@@ -118,14 +118,14 @@
   <section id="confidentialite">
     <h2>Politique de confidentialité</h2>
     <p>BadUp aide un joueur de badminton à préparer sa séance d’entraînement (exercices, séances, séance express), puis à la suivre au bord du terrain : minuteur, effort et récup, annonces vocales. Cette page explique quelles données l’application utilise, où elles sont gardées, et comment les effacer.</p>
-    <div class="callout">En bref : l’application marche sans compte, et tout reste sur ton téléphone. Le compte, facultatif, sert seulement à ajouter des partenaires : le serveur ne garde que ton adresse email, ton prénom, ton niveau, tes partenaires et ce que vous vous envoyez. Pas de publicité, pas de statistiques d’usage, pas de revente de données, pas de géolocalisation.</div>
+    <div class="callout">En bref : l’application marche sans compte, et tout reste sur ton téléphone. Le compte, facultatif, sert à ajouter des partenaires et à sauvegarder tes exercices : le serveur ne garde que ton adresse email, ton prénom, ton niveau, tes partenaires, ce que vous vous envoyez et tes exercices. Pas de publicité, pas de statistiques d’usage, pas de revente de données, pas de géolocalisation.</div>
 
     <h3>Ce qui reste sur ton téléphone</h3>
     <p>Sans compte comme avec, ces données sont enregistrées <strong>uniquement sur ton téléphone</strong> et ne sont envoyées nulle part :</p>
     <ul>
       <li>tes séances préparées, tes modèles et leurs dates ;</li>
       <li>ton historique : séances jouées, ressenti et notes ;</li>
-      <li>les exercices que tu crées et tes exercices favoris ;</li>
+      <li>les exercices que tu crées (avec un compte, ils sont aussi gardés sur le serveur, voir ci-dessous) et tes exercices favoris ;</li>
       <li>ton profil : prénom, niveau, ce que tu joues (simple, double, mixte) ;</li>
       <li>tes réglages : rappels de séance, son, voix, écran allumé.</li>
     </ul>
@@ -141,12 +141,13 @@
       <li><strong>Les séances que tu partages</strong> avec un partenaire : titre, nombre de joueurs et exercices, avec une copie des exercices que tu as créés qu’elles utilisent. Effacées dès qu’il les ajoute ou les ignore, sinon au bout de 30 jours.</li>
       <li><strong>Les séances que tu as jouées avec des partenaires</strong>, si tu les coches en fin de séance : la séance (titre, nombre de joueurs, exercices) et ce qui a été fait (date, durée, exercices faits, temps d’effort), jamais ton ressenti ni ta note. Effacées dès qu’ils les ajoutent à leur historique ou les ignorent, sinon au bout de 30 jours.</li>
       <li><strong>Les exercices que tu partages</strong> avec un partenaire : une copie d’un exercice que tu as créé (nom, consignes, schéma), ou le nom d’un exercice de l’app que tu lui conseilles. Effacés dès qu’il les ajoute ou les ignore, sinon au bout de 30 jours.</li>
+      <li><strong>Tes exercices</strong> (« Mes exercices » : ceux que tu as créés, dupliqués ou reçus ; nom, objectif, consignes, minuteur, rôles, schéma), envoyés à chaque changement avec l’heure du changement, pour les retrouver sur un autre téléphone ou après avoir réinstallé l’application. Un exercice que tu supprimes est effacé du serveur ; seuls son identifiant et l’heure de la suppression restent, pour le supprimer aussi de tes autres appareils. Effacés avec ton compte.</li>
       <li><strong>Tes invitations</strong> à une séance planifiée : titre, date, heure, durée, nombre de joueurs, les partenaires invités et leurs réponses. Effacées le lendemain de la séance.</li>
       <li><strong>L’adresse de notification de ton téléphone</strong> (fournie par Firebase Cloud Messaging) et tes choix « Séances et exercices reçus » et « Invitations », pour te prévenir quand un partenaire t’envoie une séance ou un exercice, a joué une séance avec toi, t’invite ou répond à ton invitation. Effacée quand tu te déconnectes. Le texte de ces notifications (prénom du partenaire, titre et date de la séance) est gardé au plus un jour.</li>
     </ul>
 
     <h3>Pourquoi</h3>
-    <p>Uniquement pour faire fonctionner l’application : te connecter, ajouter des partenaires, leur envoyer des séances et des exercices, et les inviter. La base légale est l’exécution du service que tu demandes en créant un compte.</p>
+    <p>Uniquement pour faire fonctionner l’application : te connecter, sauvegarder tes exercices, ajouter des partenaires, leur envoyer des séances et des exercices, et les inviter. La base légale est l’exécution du service que tu demandes en créant un compte.</p>
 
     <h3>Qui voit quoi</h3>
     <ul>
@@ -155,6 +156,7 @@
       <li>Ton <strong>code partenaire</strong> n’est visible que de toi : tu choisis à qui le montrer ou le partager. Toute personne qui a ton code peut devenir ton partenaire ; tu peux la retirer à tout moment.</li>
       <li>Une <strong>séance</strong> ou un <strong>exercice partagé</strong>, ou une <strong>invitation</strong>, n’est visible que de toi et des partenaires à qui tu l’envoies.</li>
       <li>Une <strong>séance jouée</strong> n’est envoyée qu’aux partenaires que tu coches en fin de séance, sans ton ressenti ni ta note.</li>
+      <li>Tes <strong>exercices</strong> ne sont visibles que de toi (sauf ceux que tu partages).</li>
       <li>Tes autres <strong>séances et ton historique</strong> restent sur ton téléphone : ni tes partenaires ni nous ne les voyons.</li>
     </ul>
 
@@ -196,9 +198,10 @@
       <li>Ton compte : adresse email, prénom, niveau et code partenaire.</li>
       <li>Tous tes liens de partenaires : tu disparais de la liste de tes partenaires.</li>
       <li>Les séances et exercices partagés et les invitations que tu as envoyés ou reçus.</li>
+      <li>Tes exercices.</li>
       <li>L’adresse de notification de ton téléphone et les notifications en attente.</li>
     </ul>
-    <p>Rien n’est conservé sur le serveur. Tes séances et ton historique, gardés sur ton téléphone, y restent : pour les effacer aussi, voir ci-dessous.</p>
+    <p>Rien n’est conservé sur le serveur. Tes séances, ton historique et tes exercices, gardés sur ton téléphone, y restent : pour les effacer aussi, voir ci-dessous.</p>
   </section>
 
   <section id="donnees">
@@ -207,10 +210,11 @@
     <ul>
       <li><strong>Un partenaire</strong> : ouvre sa fiche, puis <strong>Retirer de mes partenaires</strong>. Le lien est effacé du serveur, pour vous deux, avec les séances, exercices et invitations que vous vous étiez envoyés.</li>
       <li><strong>Prénom et niveau</strong> : Profil, Réglages. Ton prénom peut être laissé vide ; le changement est envoyé au serveur.</li>
+      <li><strong>Un de tes exercices</strong> : Exercices, Mes exercices, ouvre l’exercice, <strong>Modifier</strong>, puis <strong>Supprimer l’exercice</strong>. Il est aussi effacé du serveur et de tes autres appareils.</li>
       <li><strong>Une séance jouée</strong> : Profil, Historique, touche la séance, puis <strong>Supprimer de l’historique</strong>.</li>
       <li><strong>Tout ce qui est sur le téléphone</strong> (séances, historique, favoris, profil, réglages) : désinstalle l’application, ou efface ses données dans les réglages du téléphone (Applications, BadUp, Stockage, Effacer les données).</li>
     </ul>
-    <p>Se déconnecter (Profil, Réglages, <strong>Se déconnecter</strong>) efface du téléphone ton code partenaire et la liste de tes partenaires, mais garde ton compte sur le serveur.</p>
+    <p>Se déconnecter (Profil, Réglages, <strong>Se déconnecter</strong>) efface du téléphone ton code partenaire et la liste de tes partenaires, mais garde ton compte (et tes exercices) sur le serveur. Tes exercices restent aussi sur le téléphone.</p>
     <p>Pour toute autre demande, écris à <a href="mailto:badup.app@gmail.com?subject=Suppression%20de%20donn%C3%A9es%20BadUp">badup.app@gmail.com</a> depuis l’adresse email de ton compte, en précisant ce que tu veux effacer. C’est fait sous 30 jours au plus, et tu reçois une confirmation.</p>
   </section>
 
