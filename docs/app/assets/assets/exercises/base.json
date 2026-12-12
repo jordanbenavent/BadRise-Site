@@ -312,58 +312,6 @@
       }
     },
     {
-      "id": "half-court-singles",
-      "name": "Simple en demi-terrain",
-      "goal": "Un simple sur la moitié du terrain dans la longueur : on ne peut faire courir l’autre que vers l’avant et l’arrière. Travaille la profondeur et la construction du point.",
-      "theme": "rear-court",
-      "players": { "min": 2, "max": 4 },
-      "groupSetup": "À 4 : deux matchs en même temps, un par moitié de terrain. À 3 : le gagnant de la série reste, le perdant sort.",
-      "equipment": "Quelques volants",
-      "diagram": {
-        "players": [
-          { "at": [4.0, 1.75] },
-          { "at": [9.4, 1.75] }
-        ],
-        "rally": [
-          { "hitter": 0, "from": [4.0, 1.75], "to": [12.3, 1.3], "type": "serve", "label": "Service long" },
-          { "hitter": 1, "from": [12.3, 1.3], "to": [1.0, 2.4] },
-          { "hitter": 0, "from": [1.0, 2.4], "to": [8.2, 1.1] }
-        ],
-        "zones": [
-          { "x": 0.0, "y": 0.46, "width": 13.4, "height": 2.59, "label": "Zone de jeu" }
-        ]
-      },
-      "levels": {
-        "beginner": {
-          "timer": { "effort": 60, "rest": 30, "sets": 6 },
-          "steps": [
-            "On coupe le terrain en deux dans la longueur (ligne centrale) : un joueur de chaque côté du filet, sur la même moitié.",
-            "Échanges coopératifs en dégagés et amortis, en revenant au centre de sa zone après chaque frappe.",
-            "Objectif : des échanges de 10 frappes."
-          ],
-          "keyPoints": "Revenir au centre de sa zone après chaque frappe. Alterner long et court pour déplacer l’autre."
-        },
-        "intermediate": {
-          "timer": { "effort": 60, "rest": 30, "sets": 8 },
-          "steps": [
-            "Sur une moitié du terrain dans la longueur (ligne centrale), un joueur de chaque côté du filet.",
-            "On joue les points ; chaque échange commence par un service long (haut, au fond).",
-            "Construire le point : faire courir l’autre devant et derrière avant d’attaquer. 60 s de jeu, 30 s de récup."
-          ],
-          "keyPoints": "Le demi-terrain oblige à jouer dans la longueur : chercher la profondeur et le filet."
-        },
-        "advanced": {
-          "timer": { "effort": 60, "rest": 30, "sets": 10 },
-          "steps": [
-            "Sur une moitié du terrain dans la longueur, points à vitesse de match ; chaque échange commence par un service long.",
-            "Contrainte : pas de smash avant la 4e frappe de l’échange, pour obliger à construire.",
-            "Le score continue d’une série à l’autre. 60 s de jeu, 30 s de récup."
-          ],
-          "keyPoints": "Attaquer seulement sur un volant court ou mal placé. Le replacement au centre décide de la qualité de la frappe suivante."
-        }
-      }
-    },
-    {
       "id": "rear-court-shadow",
       "name": "Shadow arrière et frappes à vide",
       "goal": "Shadow (déplacement sans volant) vers les deux coins du fond : on mime la frappe au-dessus de la tête, puis on revient au centre.",
@@ -751,6 +699,219 @@
             "Annoncer sa cible avant de servir. Objectif : 8 sur 10 dans la cible annoncée."
           ],
           "keyPoints": "Le flick passe juste hors de portée du receveur. Même préparation que pour le service court : rien ne doit trahir le service long."
+        }
+      }
+    },
+    {
+      "id": "half-court-singles",
+      "name": "Simple en demi-terrain",
+      "goal": "Un simple sur la moitié du terrain dans la longueur : on ne peut faire courir l’autre que vers l’avant et l’arrière. Travaille la profondeur et la construction du point.",
+      "theme": "singles",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 4 : deux matchs en même temps, un par moitié de terrain. À 3 : le gagnant de la série reste, le perdant sort.",
+      "equipment": "Quelques volants",
+      "diagram": {
+        "players": [
+          { "at": [4.0, 1.75] },
+          { "at": [9.4, 1.75] }
+        ],
+        "rally": [
+          { "hitter": 0, "from": [4.0, 1.75], "to": [12.3, 1.3], "type": "serve", "label": "Service long" },
+          { "hitter": 1, "from": [12.3, 1.3], "to": [1.0, 2.4] },
+          { "hitter": 0, "from": [1.0, 2.4], "to": [8.2, 1.1] }
+        ],
+        "zones": [
+          { "x": 0.0, "y": 0.46, "width": 13.4, "height": 2.59, "label": "Zone de jeu" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 60, "rest": 30, "sets": 6 },
+          "steps": [
+            "On coupe le terrain en deux dans la longueur (ligne centrale) : un joueur de chaque côté du filet, sur la même moitié.",
+            "Échanges coopératifs en dégagés et amortis, en revenant au centre de sa zone après chaque frappe.",
+            "Objectif : des échanges de 10 frappes."
+          ],
+          "keyPoints": "Revenir au centre de sa zone après chaque frappe. Alterner long et court pour déplacer l’autre."
+        },
+        "intermediate": {
+          "timer": { "effort": 60, "rest": 30, "sets": 8 },
+          "steps": [
+            "Sur une moitié du terrain dans la longueur (ligne centrale), un joueur de chaque côté du filet.",
+            "On joue les points ; chaque échange commence par un service long (haut, au fond).",
+            "Construire le point : faire courir l’autre devant et derrière avant d’attaquer. 60 s de jeu, 30 s de récup."
+          ],
+          "keyPoints": "Le demi-terrain oblige à jouer dans la longueur : chercher la profondeur et le filet."
+        },
+        "advanced": {
+          "timer": { "effort": 60, "rest": 30, "sets": 10 },
+          "steps": [
+            "Sur une moitié du terrain dans la longueur, points à vitesse de match ; chaque échange commence par un service long.",
+            "Contrainte : pas de smash avant la 4e frappe de l’échange, pour obliger à construire.",
+            "Le score continue d’une série à l’autre. 60 s de jeu, 30 s de récup."
+          ],
+          "keyPoints": "Attaquer seulement sur un volant court ou mal placé. Le replacement au centre décide de la qualité de la frappe suivante."
+        }
+      }
+    },
+    {
+      "id": "singles-routine",
+      "name": "Routine du simple",
+      "goal": "La boucle de base du simple : dégagé, amorti, contre-amorti, lob. Travaille la régularité, la précision et le retour au centre.",
+      "theme": "singles",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 3 : deux joueurs du même côté qui alternent à chaque boucle. À 4 : deux boucles en même temps, une par moitié de terrain.",
+      "equipment": "Quelques volants",
+      "diagram": {
+        "players": [
+          { "at": [3.4, 3.05] },
+          { "at": [10.0, 3.05] }
+        ],
+        "rally": [
+          { "hitter": 0, "from": [3.4, 3.05], "to": [12.7, 1.1], "type": "clear", "label": "Dégagé" },
+          { "hitter": 1, "from": [12.7, 1.1], "to": [5.5, 1.2], "type": "drop", "label": "Amorti" },
+          { "hitter": 0, "from": [5.5, 1.2], "to": [7.5, 1.1], "type": "net", "label": "Contre-amorti" },
+          { "hitter": 1, "from": [7.5, 1.1], "to": [0.7, 1.1], "type": "lift", "label": "Lob" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 60, "rest": 30, "sets": 6 },
+          "steps": [
+            "Un joueur de chaque côté du filet, au centre de son demi-terrain.",
+            "La boucle, le long de la ligne : dégagé, amorti, contre-amorti, lob, puis on recommence.",
+            "Chacun revient au centre après sa frappe. On échange les coups (qui dégage, qui amortit) à chaque série."
+          ],
+          "keyPoints": "Dégagé et lob hauts et au fond ; amorti et contre-amorti près du filet. Revenir au centre à chaque fois."
+        },
+        "intermediate": {
+          "timer": { "effort": 60, "rest": 30, "sets": 8 },
+          "steps": [
+            "Un joueur de chaque côté, au centre de son demi-terrain : dégagé, amorti, contre-amorti, lob, en boucle.",
+            "On alterne les côtés : une boucle côté coup droit, la suivante côté revers, avec l’amorti croisé.",
+            "Compter les boucles réussies d’affilée. On échange les coups à chaque série."
+          ],
+          "keyPoints": "Même préparation pour le dégagé et l’amorti, pour que l’autre ne lise rien. Être revenu au centre avant que l’autre frappe."
+        },
+        "advanced": {
+          "timer": { "effort": 45, "rest": 30, "sets": 10 },
+          "steps": [
+            "La boucle à vitesse de match : dégagé d’attaque (plus tendu), amorti rapide, contre-amorti serré, lob.",
+            "Direction libre : chacun choisit ligne ou croisé, l’autre doit suivre sans casser la boucle.",
+            "45 s à fond, 30 s de récup. On échange les coups à chaque série."
+          ],
+          "keyPoints": "Prendre le volant le plus tôt possible. Un contre-amorti frappé haut, près de la bande, force un lob court."
+        }
+      }
+    },
+    {
+      "id": "singles-two-on-one",
+      "name": "Deux contre un en simple",
+      "goal": "Un joueur seul contre deux relanceurs qui le font courir sur tout le terrain de simple. Travaille le déplacement, l’endurance et les choix sous pression.",
+      "theme": "singles",
+      "players": { "min": 3, "max": 4 },
+      "groupSetup": "À 4 : le quatrième remplace un relanceur à chaque série ; chacun passe seul à son tour.",
+      "equipment": "1 boîte de volants",
+      "roles": [
+        { "id": "player", "name": "Joueur", "initial": "J" },
+        { "id": "feeder", "name": "Relanceur", "initial": "R" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "player", "at": [3.4, 3.05] },
+          { "role": "feeder", "at": [8.4, 3.05] },
+          { "role": "feeder", "at": [11.6, 3.05] }
+        ],
+        "rally": [
+          { "hitter": 2, "from": [11.6, 3.05], "to": [0.8, 1.1], "type": "clear", "label": "Dégagé" },
+          { "hitter": 0, "from": [0.8, 1.1], "to": [8.2, 1.2], "type": "drop", "label": "Amorti" },
+          { "hitter": 1, "from": [8.2, 1.2], "to": [5.5, 5.0], "type": "net", "label": "Contre-amorti croisé" },
+          { "hitter": 0, "from": [5.5, 5.0], "to": [12.6, 5.0], "type": "lift", "label": "Lob" },
+          { "hitter": 2, "from": [12.6, 5.0], "to": [0.8, 5.0], "type": "clear", "label": "Dégagé" }
+        ],
+        "zones": [
+          { "x": 0.0, "y": 0.46, "width": 6.7, "height": 5.18, "label": "Terrain du joueur" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 40, "rest": 40, "sets": 6 },
+          "steps": [
+            "Le joueur seul au centre de son terrain de simple ; en face, deux relanceurs, un devant, un derrière.",
+            "Les relanceurs jouent coopératif : volants hauts et lents, aux quatre coins, pour faire bouger le joueur.",
+            "Le joueur renvoie tout vers eux et revient au centre après chaque frappe. On tourne à chaque série."
+          ],
+          "keyPoints": "Revenir au centre après chaque frappe : c’est ce qui rend le coin suivant atteignable. Jouer haut pour se donner du temps."
+        },
+        "intermediate": {
+          "timer": { "effort": 45, "rest": 45, "sets": 8 },
+          "steps": [
+            "Le joueur seul sur tout le terrain de simple ; deux relanceurs en face, un devant, un derrière.",
+            "Les relanceurs varient longueur et direction, sans chercher la faute.",
+            "Le joueur construit comme en match et attaque sur un volant court. On tourne à chaque série."
+          ],
+          "keyPoints": "En retard, choisir le coup qui donne du temps (lob, dégagé haut) ; attaquer seulement en avance sur le volant."
+        },
+        "advanced": {
+          "timer": { "effort": 40, "rest": 60, "sets": 8 },
+          "steps": [
+            "Les relanceurs jouent pour gagner : vite, à plat, smash permis sur un volant court.",
+            "Le joueur seul tient l’échange le plus longtemps possible, sans faute directe.",
+            "40 s à fond, 60 s de récup : c’est très exigeant. On tourne à chaque série."
+          ],
+          "keyPoints": "Défendre long et croisé pour sortir de la pression. Rester bas sur les appuis et se replacer vite, même fatigué."
+        }
+      }
+    },
+    {
+      "id": "singles-end-of-set",
+      "name": "Fins de set en simple",
+      "goal": "Jouer des fins de set comme en match, en partant d’un score serré. Travaille la gestion de la pression, le service et les choix sur les points importants.",
+      "theme": "singles",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 3 ou 4 : le gagnant de la série reste sur le terrain, le perdant laisse sa place au suivant.",
+      "equipment": "Quelques volants",
+      "diagram": {
+        "players": [
+          { "at": [4.6, 3.6] },
+          { "at": [9.0, 2.5] }
+        ],
+        "rally": [
+          { "hitter": 0, "from": [4.6, 3.6], "to": [12.9, 1.0], "type": "serve", "label": "Service long" },
+          { "hitter": 1, "from": [12.9, 1.0], "to": [0.7, 4.6], "type": "clear", "label": "Dégagé" },
+          { "hitter": 0, "from": [0.7, 4.6], "to": [7.6, 5.2], "type": "drop", "label": "Amorti" }
+        ],
+        "zones": [
+          { "x": 0.0, "y": 0.46, "width": 13.4, "height": 5.18, "label": "Zone de jeu" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 180, "rest": 60, "sets": 4 },
+          "steps": [
+            "Un simple sur tout le terrain, sans les couloirs. Le score part de 15-15.",
+            "Règles normales : le gagnant du point sert. La série s’arrête à 21 ou au bout du temps.",
+            "Entre deux séries, chacun dit une chose qui a marché."
+          ],
+          "keyPoints": "Dans le doute, jouer haut et au fond : faire jouer l’autre plutôt que forcer le coup."
+        },
+        "intermediate": {
+          "timer": { "effort": 180, "rest": 60, "sets": 4 },
+          "steps": [
+            "Simple sur tout le terrain, score de départ 17-17.",
+            "La série s’arrête à 21 (2 points d’écart, jusqu’à 30) ou au bout du temps. Le perdant sert la suivante.",
+            "Avant chaque point, un plan simple : où servir, quel premier coup jouer."
+          ],
+          "keyPoints": "Sous pression, garder son jeu : pas de coup nouveau à 19-19. Un service sûr et un premier coup prévu."
+        },
+        "advanced": {
+          "timer": { "effort": 150, "rest": 45, "sets": 5 },
+          "steps": [
+            "Simple à vitesse de match, en partant mené 18-19 : on alterne qui est mené à chaque série.",
+            "La série s’arrête à 21 ou au bout du temps.",
+            "Le perdant de la série fait 5 fentes au filet avant la suivante."
+          ],
+          "keyPoints": "Sur les points importants : coups à faible risque et intention claire. Respirer et se replacer entre les points."
         }
       }
     },
