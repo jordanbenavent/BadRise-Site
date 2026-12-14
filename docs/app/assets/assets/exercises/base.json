@@ -1251,6 +1251,7 @@
       "name": "Shadow 6 coins",
       "goal": "Shadow (sans volant) vers les 6 coins du demi-terrain : 2 au filet, 2 sur les côtés, 2 au fond. Le déplacement de base du badminton.",
       "theme": "footwork",
+      "places": ["gym", "home", "gym-room"],
       "players": { "min": 1, "max": 4 },
       "groupSetup": "À plusieurs : un joueur par moitié de terrain dans la longueur, ou on tourne à chaque série.",
       "equipment": "Une raquette",
@@ -1459,6 +1460,8 @@
       "goal": "Des sauts et des départs très courts, à fond, avec une longue récupération. Rend les jambes plus explosives pour les départs en match.",
       "theme": "fitness",
       "fitnessKind": "explosive",
+      "places": ["gym", "gym-room", "outdoor"],
+      "forBad": "Des premiers pas plus rapides : tu pars plus tôt vers le volant et tu sautes plus haut pour smasher.",
       "players": { "min": 1, "max": 4 },
       "equipment": "Aucun",
       "levels": {
@@ -1497,6 +1500,8 @@
       "goal": "Gainage du ventre et du dos. Un tronc solide stabilise les frappes et les changements de direction.",
       "theme": "fitness",
       "fitnessKind": "strength",
+      "places": ["gym", "home", "gym-room", "outdoor"],
+      "forBad": "Un tronc solide transmet la force des jambes à la raquette et te garde stable quand tu changes de direction.",
       "players": { "min": 1, "max": 4 },
       "equipment": "Un tapis (facultatif)",
       "levels": {
@@ -1535,6 +1540,8 @@
       "goal": "Renforcer les petits muscles de l’épaule qui freinent le bras après la frappe. Protège l’épaule des smashs à répétition.",
       "theme": "fitness",
       "fitnessKind": "strength",
+      "places": ["gym", "home", "gym-room", "outdoor"],
+      "forBad": "Une épaule qui freine bien le bras après la frappe : tu smashes plus fort et plus longtemps sans te blesser.",
       "players": { "min": 1, "max": 4 },
       "equipment": "Un élastique de renforcement",
       "levels": {
@@ -1573,6 +1580,8 @@
       "goal": "Bonds d’un pied sur l’autre, sur le côté. Travaille la poussée latérale et la stabilité du genou à la réception.",
       "theme": "fitness",
       "fitnessKind": "explosive",
+      "places": ["gym", "home", "gym-room", "outdoor"],
+      "forBad": "Des poussées latérales plus puissantes : tu atteins les volants sur les côtés en défense et tu reviens vite au centre.",
       "players": { "min": 1, "max": 4 },
       "equipment": "Aucun",
       "levels": {
@@ -1602,6 +1611,647 @@
             "15 s explosives, 45 s de récup : chaque appui doit rester maximal."
           ],
           "keyPoints": "Temps de contact au sol le plus court possible. Pousser sur la jambe extérieure pour changer de direction."
+        }
+      }
+    },
+    {
+      "id": "jump-squats",
+      "name": "Squats sautés",
+      "goal": "Des squats enchaînés avec un saut vertical à fond. Rend les jambes plus explosives pour les sauts et les départs.",
+      "theme": "fitness",
+      "fitnessKind": "explosive",
+      "places": ["gym", "home", "gym-room", "outdoor"],
+      "forBad": "Plus de détente pour smasher en suspension, et des jambes qui poussent fort à chaque départ vers le volant.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 10, "rest": 50, "sets": 6 },
+          "steps": [
+            "Pieds écartés largeur d’épaules, descendre en squat, fesses en arrière, jusqu’aux cuisses parallèles au sol.",
+            "Sauter le plus haut possible, bras lancés vers le haut, puis se réceptionner en douceur et marquer un arrêt.",
+            "4 à 5 sauts par série, récupération complète."
+          ],
+          "keyPoints": "Atterrir sur l’avant des pieds, genoux dans l’axe des pieds. On arrête la série si la réception se dégrade."
+        },
+        "intermediate": {
+          "timer": { "effort": 15, "rest": 45, "sets": 8 },
+          "steps": [
+            "Squats sautés enchaînés : à la réception, redescendre directement en squat et repartir.",
+            "Saut maximal à chaque répétition, bras lancés vers le haut.",
+            "15 s à fond, 45 s de récup complète."
+          ],
+          "keyPoints": "Se réceptionner en silence, dos droit. Mieux vaut 6 sauts hauts que 10 sauts mous."
+        },
+        "advanced": {
+          "timer": { "effort": 15, "rest": 45, "sets": 10 },
+          "steps": [
+            "Squats sautés enchaînés, temps de contact au sol le plus court possible.",
+            "Séries paires : squat sauté avec un quart de tour en l’air, en alternant le côté.",
+            "15 s explosives, 45 s de récup : chaque saut doit rester maximal."
+          ],
+          "keyPoints": "Gainage actif pendant tout le saut. Le quart de tour part des hanches, comme un replacement en match."
+        }
+      }
+    },
+    {
+      "id": "alternating-jump-lunges",
+      "name": "Fentes sautées alternées",
+      "goal": "Des fentes avec changement de jambe en l’air. Développe la poussée de chaque jambe et l’équilibre à la réception.",
+      "theme": "fitness",
+      "fitnessKind": "explosive",
+      "places": ["gym", "home", "gym-room", "outdoor"],
+      "forBad": "La fente du filet, en plus puissant : tu arrives plus vite sous le volant et tu repousses plus fort pour revenir au centre.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 15, "rest": 45, "sets": 6 },
+          "steps": [
+            "Séries impaires (1re, 3e…) : fentes avant alternées sans saut, le genou arrière descend près du sol.",
+            "Séries paires : une fente sautée à la fois, en marquant un arrêt stable à chaque réception.",
+            "Rythme régulier, récupération complète."
+          ],
+          "keyPoints": "Genou avant dans l’axe du pied, buste droit. On ralentit dès que l’équilibre se perd."
+        },
+        "intermediate": {
+          "timer": { "effort": 15, "rest": 45, "sets": 8 },
+          "steps": [
+            "En fente, sauter et changer de jambe en l’air, puis enchaîner sans arrêt.",
+            "Descendre à chaque fois jusqu’à frôler le sol avec le genou arrière.",
+            "15 s à fond, 45 s de récup."
+          ],
+          "keyPoints": "Se réceptionner en douceur, les deux pieds en même temps. La hauteur du saut avant la vitesse."
+        },
+        "advanced": {
+          "timer": { "effort": 20, "rest": 40, "sets": 10 },
+          "steps": [
+            "Fentes sautées enchaînées, le plus haut et le plus vite possible.",
+            "Toutes les 4 fentes, un saut groupé, genoux montés vers la poitrine.",
+            "20 s explosives, 40 s de récup : on arrête la série si les fentes raccourcissent."
+          ],
+          "keyPoints": "Temps de contact au sol court, gainage actif. Les bras accompagnent le saut, comme en course."
+        }
+      }
+    },
+    {
+      "id": "wall-sit",
+      "name": "Chaise contre le mur",
+      "goal": "Tenir assis dos au mur, sans chaise, cuisses parallèles au sol. Renforce les cuisses pour rester bas pendant l’échange.",
+      "theme": "fitness",
+      "fitnessKind": "strength",
+      "places": ["gym", "home", "gym-room"],
+      "forBad": "Des cuisses qui tiennent la position basse : tu restes fléchi et prêt à partir, même à la fin d’un long échange.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Un mur",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 45, "sets": 6 },
+          "steps": [
+            "Dos plaqué au mur, descendre jusqu’à plier les genoux à 90°, pieds à plat devant soi.",
+            "Tenir la position, bras le long du corps, en respirant normalement.",
+            "Si c’est trop dur, remonter un peu : genoux moins pliés."
+          ],
+          "keyPoints": "Genoux au-dessus des chevilles, pas en avant. Dos et tête collés au mur pendant tout l’effort."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 40, "sets": 8 },
+          "steps": [
+            "Chaise contre le mur, cuisses parallèles au sol, genoux à 90°.",
+            "Séries paires : soulever un talon puis l’autre, en alternance, sans bouger le bassin.",
+            "Tenir jusqu’au bout de l’effort en respirant calmement."
+          ],
+          "keyPoints": "Poids réparti sur les deux jambes. Ça brûle dans les cuisses, mais jamais de douleur au genou."
+        },
+        "advanced": {
+          "timer": { "effort": 45, "rest": 30, "sets": 8 },
+          "steps": [
+            "Chaise contre le mur, un peu plus bas que 90° si les genoux le permettent.",
+            "Séries paires : tendre une jambe devant soi, en changeant de jambe à mi-temps.",
+            "Finir chaque série par 3 squats sautés, juste à côté du mur."
+          ],
+          "keyPoints": "Sur une jambe, le genou reste dans l’axe du pied. Le bassin reste à niveau pendant tout l’effort."
+        }
+      }
+    },
+    {
+      "id": "push-ups-and-plank",
+      "name": "Pompes et gainage",
+      "goal": "Des pompes et du gainage en alternance. Renforce le haut du corps et le tronc, qui portent chaque frappe.",
+      "theme": "fitness",
+      "fitnessKind": "strength",
+      "places": ["gym", "home", "gym-room", "outdoor"],
+      "forBad": "Un haut du corps plus solide : des frappes plus fortes depuis le fond du court, et un bras qui tient tout le match.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Séries impaires (1re, 3e…) : pompes sur les genoux, mains un peu plus écartées que les épaules.",
+            "Séries paires : planche sur les avant-bras, corps aligné des épaules aux genoux ou aux talons.",
+            "S’arrêter avant de perdre la position : mieux vaut 5 pompes propres que 10 mal faites."
+          ],
+          "keyPoints": "Ventre serré, dos plat : le bassin ne s’affaisse pas. C’est la poitrine qui descend, pas la tête."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 30, "sets": 8 },
+          "steps": [
+            "Séries impaires : pompes sur les pieds, descente en 2 secondes, poussée rapide.",
+            "Séries paires : planche bras tendus, une main touche l’épaule opposée, en alternance.",
+            "Pause sur les genoux si besoin, puis repartir jusqu’à la fin de l’effort."
+          ],
+          "keyPoints": "Coudes à 45° du corps, pas écartés à l’horizontale. Le bassin ne tourne pas quand la main se lève."
+        },
+        "advanced": {
+          "timer": { "effort": 45, "rest": 30, "sets": 10 },
+          "steps": [
+            "Séries impaires : pompes explosives, les mains décollent du sol à chaque poussée.",
+            "Séries paires : en appui sur les mains, ramener un genou puis l’autre vers la poitrine, en rythme.",
+            "Rythme régulier jusqu’au bout de l’effort."
+          ],
+          "keyPoints": "Se réceptionner bras légèrement fléchis, sans bloquer les coudes. Gainage actif pendant tout l’effort."
+        }
+      }
+    },
+    {
+      "id": "on-the-spot-cardio",
+      "name": "Cardio sur place",
+      "goal": "Des mouvements enchaînés sur place, sans matériel : jumping jacks, montées de genoux, burpees. Fait monter le cœur dans un petit espace.",
+      "theme": "fitness",
+      "fitnessKind": "cardio",
+      "places": ["gym", "home", "gym-room", "outdoor"],
+      "forBad": "Le souffle pour enchaîner les échanges sans baisser de rythme, et des appuis qui restent vifs quand tu es fatigué.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Séries impaires (1re, 3e…) : jumping jacks (sauter en écartant bras et jambes, puis les ramener).",
+            "Séries paires : montées de genoux sur place, à rythme tranquille.",
+            "Rythme régulier : essoufflé, mais capable de parler."
+          ],
+          "keyPoints": "Sur l’avant des pieds, réceptions légères. Si c’est trop dur, faire les mouvements sans sauter."
+        },
+        "intermediate": {
+          "timer": { "effort": 30, "rest": 30, "sets": 10 },
+          "steps": [
+            "Une série chacun, dans l’ordre : jumping jacks, montées de genoux, pas chassés sur place, burpees.",
+            "Puis recommencer l’enchaînement jusqu’à la fin.",
+            "Rythme soutenu : essoufflé à la fin de chaque série."
+          ],
+          "keyPoints": "Burpee : mains au sol, pieds en arrière, retour accroupi, puis saut. Dos plat quand on est en planche."
+        },
+        "advanced": {
+          "timer": { "effort": 40, "rest": 20, "sets": 12 },
+          "steps": [
+            "Une série chacun, dans l’ordre : burpees, montées de genoux rapides, fentes sautées, jumping jacks.",
+            "Puis recommencer l’enchaînement jusqu’à la fin.",
+            "40 s à fond, 20 s de récup : le souffle n’a pas le temps de revenir."
+          ],
+          "keyPoints": "Des mouvements propres, même essoufflé. Le dernier tour aussi intense que le premier."
+        }
+      }
+    },
+    {
+      "id": "jump-rope",
+      "name": "Corde à sauter",
+      "goal": "Sauter à la corde par séries, de plus en plus vite. Travaille le souffle et des appuis légers sur l’avant des pieds.",
+      "theme": "fitness",
+      "fitnessKind": "cardio",
+      "places": ["gym", "home", "outdoor"],
+      "forBad": "Des appuis vifs sur l’avant des pieds, et le souffle pour enchaîner les échanges sans baisser de rythme.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Une corde à sauter",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 8 },
+          "steps": [
+            "Sauts pieds joints, petits rebonds sur l’avant des pieds, la corde tourne avec les poignets.",
+            "En cas d’erreur, repartir tout de suite, sans attendre.",
+            "Rythme tranquille : on doit pouvoir respirer à son aise."
+          ],
+          "keyPoints": "Coudes près du corps : ce sont les poignets qui font tourner la corde. Sauter juste assez haut pour la laisser passer."
+        },
+        "intermediate": {
+          "timer": { "effort": 45, "rest": 30, "sets": 10 },
+          "steps": [
+            "Séries impaires (1re, 3e…) : pieds joints, puis pas de course sur place, un pied après l’autre.",
+            "Séries paires : sauts pieds écartés puis serrés, puis d’avant en arrière.",
+            "Rythme soutenu : essoufflé à la fin de chaque série."
+          ],
+          "keyPoints": "Rester sur l’avant des pieds, talons jamais au sol. Le buste reste droit et relâché."
+        },
+        "advanced": {
+          "timer": { "effort": 60, "rest": 30, "sets": 10 },
+          "steps": [
+            "Séries impaires : pas de course rapides, genoux montés.",
+            "Séries paires : alterner 10 s au plus vite et 10 s de pas variés (écartés, croisés).",
+            "Quand c’est maîtrisé, ajouter des doubles tours : la corde passe deux fois par saut."
+          ],
+          "keyPoints": "Le rythme avant la vitesse : si on rate souvent, on ralentit. Appuis légers et silencieux, comme sur le terrain."
+        }
+      }
+    },
+    {
+      "id": "easy-run",
+      "name": "Footing",
+      "goal": "Courir à allure tranquille, sans s’arrêter. Développe l’endurance de base qui aide à récupérer entre les points.",
+      "theme": "fitness",
+      "fitnessKind": "cardio",
+      "places": ["gym-room", "outdoor"],
+      "forBad": "Une meilleure endurance : tu récupères plus vite entre les points et tu restes lucide jusqu’à la fin du match.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun (un tapis de course en salle)",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 900, "rest": 0, "sets": 1 },
+          "steps": [
+            "Courir 15 min à allure très tranquille, dehors ou sur un tapis.",
+            "Allure de conversation : on doit pouvoir parler en courant.",
+            "Si c’est trop dur, alterner 2 min de course et 1 min de marche, sans s’arrêter."
+          ],
+          "keyPoints": "Petites foulées, posées sous le corps. Mieux vaut trop lent que trop vite : on finit en ayant envie de continuer."
+        },
+        "intermediate": {
+          "timer": { "effort": 1200, "rest": 0, "sets": 1 },
+          "steps": [
+            "Courir 20 min à allure régulière, en restant capable de parler.",
+            "Garder le même rythme du début à la fin.",
+            "Sur les 2 dernières minutes, ralentir petit à petit."
+          ],
+          "keyPoints": "Respiration régulière, épaules relâchées. Si on s’essouffle, on ralentit sans s’arrêter."
+        },
+        "advanced": {
+          "timer": { "effort": 1800, "rest": 0, "sets": 1 },
+          "steps": [
+            "Courir 30 min à allure régulière, en restant à l’aise pour respirer.",
+            "Toutes les 5 min, 20 s un peu plus vite, puis revenir à l’allure de départ.",
+            "Sur les 3 dernières minutes, ralentir petit à petit."
+          ],
+          "keyPoints": "Le footing reste facile : les accélérations sont courtes et ne doivent pas essouffler. Boire après la séance."
+        }
+      }
+    },
+    {
+      "id": "intervals-30-30",
+      "name": "Fractionné 30/30",
+      "goal": "Alterner 30 s de course rapide et 30 s de course lente ou de marche. Améliore le souffle sur les efforts répétés, comme en match.",
+      "theme": "fitness",
+      "fitnessKind": "cardio",
+      "places": ["gym-room", "outdoor"],
+      "forBad": "Le souffle des échanges intenses : tu enchaînes les points rapides et tu récupères vite entre deux échanges.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun (un tapis ou un vélo en salle)",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 8 },
+          "steps": [
+            "Après quelques minutes de footing tranquille : 30 s de course rapide, mais pas à fond.",
+            "Pendant la récup : 30 s de marche active.",
+            "En salle : sur un vélo ou un tapis, en alternant de la même façon."
+          ],
+          "keyPoints": "Une allure rapide que l’on peut tenir jusqu’à la dernière série. Si la fin est impossible, le début était trop rapide."
+        },
+        "intermediate": {
+          "timer": { "effort": 30, "rest": 30, "sets": 12 },
+          "steps": [
+            "Après quelques minutes de footing tranquille : 30 s vite, environ 8 sur 10.",
+            "Pendant la récup : 30 s de footing très lent, sans s’arrêter.",
+            "En salle : sur un vélo ou un tapis, même alternance."
+          ],
+          "keyPoints": "La même allure à chaque fraction rapide : la régularité avant la vitesse. Respirer profondément pendant la récup."
+        },
+        "advanced": {
+          "timer": { "effort": 30, "rest": 30, "sets": 20 },
+          "steps": [
+            "Après 10 min de footing : 30 s à vitesse élevée, environ 9 sur 10.",
+            "Pendant la récup : 30 s de footing lent, sans s’arrêter.",
+            "Les 4 dernières fractions aussi rapides que les premières."
+          ],
+          "keyPoints": "C’est dur à la fin, mais la foulée reste propre : buste droit, bras actifs. Pas la veille d’un match."
+        }
+      }
+    },
+    {
+      "id": "hill-repeats",
+      "name": "Côtes",
+      "goal": "Monter une côte en courant vite, redescendre en marchant. Renforce les jambes et le souffle en même temps.",
+      "theme": "fitness",
+      "fitnessKind": "cardio",
+      "places": ["outdoor"],
+      "forBad": "Des jambes qui poussent fort et un souffle qui tient : tu restes rapide en fin de match, quand les autres ralentissent.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Une côte de 50 à 100 m",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 90, "sets": 6 },
+          "steps": [
+            "Trouver une côte en pente moyenne, et trottiner quelques minutes avant de commencer.",
+            "Monter 30 s en courant, vite mais pas à fond, en petites foulées.",
+            "Pendant la récup : redescendre en marchant jusqu’au départ."
+          ],
+          "keyPoints": "Buste légèrement penché vers l’avant, bras actifs. La foulée raccourcit dans la pente, la cadence reste haute."
+        },
+        "intermediate": {
+          "timer": { "effort": 45, "rest": 90, "sets": 8 },
+          "steps": [
+            "Trottiner quelques minutes avant la première montée.",
+            "Monter 45 s à allure soutenue, en poussant bien sur l’avant du pied.",
+            "Pendant la récup : redescendre en marchant ou en trottinant très doucement."
+          ],
+          "keyPoints": "Garder la même allure jusqu’en haut : ne pas partir trop vite. Descendre tranquillement pour ménager les genoux."
+        },
+        "advanced": {
+          "timer": { "effort": 45, "rest": 90, "sets": 10 },
+          "steps": [
+            "Trottiner quelques minutes avant la première montée.",
+            "Monter 45 s à fond, genoux hauts, les bras qui poussent.",
+            "Séries paires : finir les 10 derniers mètres en foulées bondissantes.",
+            "Pendant la récup : redescendre en trottinant."
+          ],
+          "keyPoints": "Chaque montée doit aller aussi loin que la première : marquer son point d’arrivée. On arrête si la foulée se dégrade."
+        }
+      }
+    },
+    {
+      "id": "sprints-20m",
+      "name": "Sprints 20 m",
+      "goal": "Des sprints courts à vitesse maximale, avec retour en marchant. Développe l’accélération des premiers mètres.",
+      "theme": "fitness",
+      "fitnessKind": "explosive",
+      "places": ["gym", "outdoor"],
+      "forBad": "Une meilleure accélération : tu es plus vite sur le volant, surtout dans les premiers pas après ton replacement.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Deux repères à 20 m l’un de l’autre",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 10, "rest": 50, "sets": 6 },
+          "steps": [
+            "Poser deux repères à 20 m l’un de l’autre (plots, sacs, lignes du gymnase).",
+            "Départ debout, en position d’attente : sprinter jusqu’au second repère en accélérant progressivement.",
+            "Pendant la récup : revenir au départ en marchant."
+          ],
+          "keyPoints": "Pas à fond dès le premier sprint : accélérer un peu plus à chaque série. Récupération complète."
+        },
+        "intermediate": {
+          "timer": { "effort": 10, "rest": 50, "sets": 8 },
+          "steps": [
+            "Départ en position d’attente, comme sur le terrain : sprint de 20 m à vitesse maximale.",
+            "Séries paires : départ de dos, demi-tour, puis sprint.",
+            "Pendant la récup : revenir au départ en marchant."
+          ],
+          "keyPoints": "Premiers pas courts et rapides, buste penché vers l’avant. Les bras tirent la course."
+        },
+        "advanced": {
+          "timer": { "effort": 15, "rest": 45, "sets": 10 },
+          "steps": [
+            "Départ au signal (clap d’un partenaire) ou quand on le décide : sprint de 20 m à fond.",
+            "Séries paires : 10 m aller, changement de direction en fente, 10 m retour.",
+            "Pendant la récup : revenir au départ en marchant, récupération complète."
+          ],
+          "keyPoints": "Chaque sprint aussi rapide que le premier : si on ralentit, allonger la récup ou arrêter."
+        }
+      }
+    },
+    {
+      "id": "running-drills",
+      "name": "Gammes athlétiques",
+      "goal": "Des exercices de course sur 15 à 20 m : montées de genoux, talons-fesses, foulées bondissantes. Rend les appuis vifs et toniques.",
+      "theme": "fitness",
+      "fitnessKind": "explosive",
+      "places": ["gym", "outdoor"],
+      "forBad": "Des appuis plus rapides et plus toniques : tu rebondis mieux sur l’avant des pieds et tu démarres plus vite.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 20, "rest": 40, "sets": 6 },
+          "steps": [
+            "Sur 15 à 20 m : aller avec une gamme, retour en trottinant.",
+            "Dans l’ordre, une gamme par série : montées de genoux, talons-fesses, pas chassés de chaque côté.",
+            "Mouvements amples et réguliers, sans chercher la vitesse."
+          ],
+          "keyPoints": "Sur l’avant des pieds, buste droit. Les bras accompagnent chaque pas."
+        },
+        "intermediate": {
+          "timer": { "effort": 20, "rest": 40, "sets": 8 },
+          "steps": [
+            "Sur 15 à 20 m : aller avec une gamme, retour en trottinant.",
+            "Une gamme par série : montées de genoux rapides, talons-fesses, pas croisés, foulées bondissantes.",
+            "Finir chaque aller par 5 m d’accélération."
+          ],
+          "keyPoints": "Temps de contact au sol court, genoux bien montés. La qualité de chaque pas avant la vitesse."
+        },
+        "advanced": {
+          "timer": { "effort": 20, "rest": 40, "sets": 10 },
+          "steps": [
+            "Sur 20 m : aller avec une gamme, retour en trottinant.",
+            "Foulées bondissantes, montées de genoux à fréquence maximale, pas chassés avec changement de direction.",
+            "Enchaîner chaque gamme par un sprint de 10 m, à fond."
+          ],
+          "keyPoints": "Chaque appui tonique et silencieux. On arrête la série si la gamme devient approximative."
+        }
+      }
+    },
+    {
+      "id": "barbell-squat",
+      "name": "Squat barre",
+      "goal": "Le squat avec une barre sur le dos, à charge modérée. Renforce les cuisses et les fessiers qui poussent à chaque déplacement.",
+      "theme": "fitness",
+      "fitnessKind": "strength",
+      "places": ["gym-room"],
+      "forBad": "Des jambes plus fortes : tu pousses plus loin dans tes fentes et tu tiens la position basse en défense.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Une barre et des disques",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 60, "sets": 6 },
+          "steps": [
+            "Barre seule (ou un haltère tenu contre la poitrine), pieds largeur d’épaules.",
+            "Descendre lentement, fesses en arrière, jusqu’aux cuisses parallèles au sol, puis remonter.",
+            "8 à 10 répétitions lentes dans l’effort, à charge légère."
+          ],
+          "keyPoints": "Dos droit, regard devant, talons au sol. Apprendre le geste avant d’ajouter du poids."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 60, "sets": 8 },
+          "steps": [
+            "Barre sur le haut du dos, avec une charge que l’on soulève une dizaine de fois proprement.",
+            "Descente en 2 secondes jusqu’aux cuisses parallèles au sol, remontée dynamique.",
+            "6 à 8 répétitions dans l’effort, puis reposer la barre."
+          ],
+          "keyPoints": "Genoux dans l’axe des pieds, ventre serré. Si le dos s’arrondit, enlever du poids."
+        },
+        "advanced": {
+          "timer": { "effort": 45, "rest": 60, "sets": 8 },
+          "steps": [
+            "Barre sur le haut du dos, avec une charge que l’on soulève 6 à 8 fois proprement.",
+            "Descente contrôlée en 2 secondes, remontée la plus rapide possible.",
+            "Séries paires : reposer la barre et enchaîner 3 squats sautés."
+          ],
+          "keyPoints": "La vitesse de remontée compte plus que le poids. Avec une charge lourde, toujours un partenaire ou des sécurités."
+        }
+      }
+    },
+    {
+      "id": "dumbbell-lunges",
+      "name": "Fentes avec haltères",
+      "goal": "Des fentes avec un haltère dans chaque main. Renforce chaque jambe séparément, comme dans une fente au filet.",
+      "theme": "fitness",
+      "fitnessKind": "strength",
+      "places": ["gym-room"],
+      "forBad": "Une fente du filet plus solide : tu arrives bas sous le volant et tu repousses fort pour revenir au centre.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Deux haltères",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 45, "sets": 6 },
+          "steps": [
+            "Un haltère léger dans chaque main, bras le long du corps.",
+            "Grand pas en avant, le genou arrière descend près du sol, puis revenir en poussant sur le talon avant.",
+            "En alternant les jambes, à rythme lent."
+          ],
+          "keyPoints": "Buste droit, genou avant dans l’axe du pied. Le pied avant reste à plat pendant toute la descente."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 45, "sets": 8 },
+          "steps": [
+            "Un haltère dans chaque main, charge moyenne.",
+            "Séries impaires (1re, 3e…) : fentes avant alternées, talon posé en premier, comme une fente au filet.",
+            "Séries paires : fentes arrière, un pas en arrière au lieu d’un pas en avant."
+          ],
+          "keyPoints": "Une poussée franche pour revenir au départ. Si le genou part vers l’intérieur, alléger."
+        },
+        "advanced": {
+          "timer": { "effort": 45, "rest": 45, "sets": 8 },
+          "steps": [
+            "Un haltère dans chaque main, charge plus lourde.",
+            "Séries impaires : fentes marchées sur 8 à 10 m, puis retour de la même façon.",
+            "Séries paires : fentes latérales, un grand pas sur le côté, comme pour une défense de côté."
+          ],
+          "keyPoints": "Retour rapide en poussant sur la jambe avant. Une charge que l’on contrôle jusqu’à la dernière fente."
+        }
+      }
+    },
+    {
+      "id": "box-jumps",
+      "name": "Box jumps",
+      "goal": "Sauter à pieds joints sur une box, redescendre en marchant. Développe la détente sans le choc d’une réception au sol.",
+      "theme": "fitness",
+      "fitnessKind": "explosive",
+      "places": ["gym-room"],
+      "forBad": "Plus de détente pour aller chercher le volant haut, et une poussée plus vive à chaque départ.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Une box ou un banc stable",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 15, "rest": 45, "sets": 6 },
+          "steps": [
+            "Box basse (30 à 40 cm), à un petit pas devant soi.",
+            "Fléchir les jambes, lancer les bras et sauter sur la box, pieds joints.",
+            "Redescendre en marchant, un pied après l’autre : 3 à 4 sauts par série."
+          ],
+          "keyPoints": "Se réceptionner en douceur, pieds à plat, genoux dans l’axe. Ne jamais redescendre en sautant."
+        },
+        "intermediate": {
+          "timer": { "effort": 15, "rest": 45, "sets": 8 },
+          "steps": [
+            "Box moyenne (40 à 60 cm). Sauts pieds joints, réception en position de squat.",
+            "Se redresser en haut de la box, puis redescendre en marchant.",
+            "4 à 5 sauts par série, chacun le plus dynamique possible."
+          ],
+          "keyPoints": "Choisir une hauteur réussie à chaque fois, sans se recroqueviller à la réception."
+        },
+        "advanced": {
+          "timer": { "effort": 15, "rest": 45, "sets": 10 },
+          "steps": [
+            "Box haute (60 cm et plus), sauts pieds joints, 4 à 5 par série.",
+            "Séries paires : un pas chassé sur le côté avant chaque saut, comme un départ en match.",
+            "Redescendre toujours en marchant."
+          ],
+          "keyPoints": "Préparation courte, saut maximal. On arrête la série dès qu’un saut est raté de peu."
+        }
+      }
+    },
+    {
+      "id": "kettlebell-swing",
+      "name": "Kettlebell swing",
+      "goal": "Lancer le kettlebell à hauteur des épaules par un coup de hanches. Développe la puissance des hanches et des fessiers.",
+      "theme": "fitness",
+      "fitnessKind": "explosive",
+      "places": ["gym-room"],
+      "forBad": "Des hanches puissantes : des départs plus explosifs, et plus de force transmise des jambes vers la frappe.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Un kettlebell",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 15, "rest": 45, "sets": 6 },
+          "steps": [
+            "Pieds un peu plus écartés que les épaules, kettlebell léger tenu à deux mains.",
+            "Pousser les fesses en arrière, le kettlebell passe entre les jambes, puis tendre les hanches d’un coup.",
+            "Le kettlebell monte à hauteur de poitrine, bras relâchés : ce sont les hanches qui le lancent."
+          ],
+          "keyPoints": "Dos droit tout le long. On plie les hanches, les genoux à peine : ce n’est pas un squat. Charge légère pour apprendre."
+        },
+        "intermediate": {
+          "timer": { "effort": 20, "rest": 40, "sets": 8 },
+          "steps": [
+            "Kettlebell de charge moyenne, swings à deux mains enchaînés.",
+            "Coup de hanches explosif : le kettlebell monte à hauteur des épaules.",
+            "20 s à fond, 40 s de récup."
+          ],
+          "keyPoints": "Fessiers serrés en haut, ventre gainé. Le dos ne force pas : s’il tire, alléger."
+        },
+        "advanced": {
+          "timer": { "effort": 20, "rest": 40, "sets": 10 },
+          "steps": [
+            "Swings à deux mains, charge plus lourde, puissance maximale.",
+            "Séries paires : swings à une main, en changeant de main à mi-temps.",
+            "À la fin de chaque série, ralentir et poser le kettlebell entre les pieds."
+          ],
+          "keyPoints": "Chaque swing reste explosif : si la hauteur baisse, arrêter la série. À une main, les épaules restent de face."
+        }
+      }
+    },
+    {
+      "id": "rowing-intervals",
+      "name": "Rameur : 1 min vite, 1 min tranquille",
+      "goal": "Alterner 1 min de rameur rapide et 1 min tranquille, sans quitter la machine. Travaille le souffle et tout le corps, sans chocs.",
+      "theme": "fitness",
+      "fitnessKind": "cardio",
+      "places": ["gym-room"],
+      "forBad": "Le souffle des longs échanges, sans choc pour les genoux : tu récupères mieux entre les points.",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Un rameur",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 60, "rest": 60, "sets": 6 },
+          "steps": [
+            "Ramer tranquillement quelques minutes avant de commencer.",
+            "Pendant l’effort : 1 min à bon rythme, environ 7 sur 10.",
+            "Pendant la récup : continuer à ramer très doucement, sans s’arrêter."
+          ],
+          "keyPoints": "Le geste dans l’ordre : jambes, puis buste, puis bras ; l’inverse au retour. Les jambes font le gros du travail."
+        },
+        "intermediate": {
+          "timer": { "effort": 60, "rest": 60, "sets": 8 },
+          "steps": [
+            "Pendant l’effort : 1 min vite, environ 8 sur 10, cadence plus élevée.",
+            "Pendant la récup : 1 min de rame tranquille.",
+            "Garder le même rythme sur toutes les minutes rapides : l’écran du rameur aide."
+          ],
+          "keyPoints": "Pousser fort avec les jambes, dos droit. Une cadence régulière vaut mieux qu’un départ trop rapide."
+        },
+        "advanced": {
+          "timer": { "effort": 60, "rest": 60, "sets": 10 },
+          "steps": [
+            "Pendant l’effort : 1 min presque à fond, environ 9 sur 10.",
+            "Pendant la récup : 1 min de rame tranquille, en respirant amplement.",
+            "Les 2 dernières minutes rapides aussi fortes que les premières."
+          ],
+          "keyPoints": "C’est dur à la fin : le geste reste propre, dos droit. Si le geste se dégrade, ralentir la cadence et pousser plus fort."
         }
       }
     },
@@ -1680,6 +2330,82 @@
       }
     },
     {
+      "id": "joint-warm-up",
+      "name": "Échauffement articulaire",
+      "goal": "Réveiller chaque articulation, des chevilles aux épaules, puis faire monter le cœur. Sans matériel, n’importe où.",
+      "theme": "warm-up",
+      "places": ["gym", "home", "gym-room", "outdoor"],
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 45, "rest": 15, "sets": 6 },
+          "steps": [
+            "Séries 1 et 2 : cercles de chevilles, de genoux et de hanches, dans un sens puis dans l’autre.",
+            "Séries 3 et 4 : cercles d’épaules, de bras, de coudes et de poignets.",
+            "Séries 5 et 6 : montées de genoux et talons-fesses sur place, à rythme tranquille."
+          ],
+          "keyPoints": "Des mouvements amples et lents, sans à-coups. On finit réchauffé, jamais essoufflé."
+        },
+        "intermediate": {
+          "timer": { "effort": 45, "rest": 15, "sets": 8 },
+          "steps": [
+            "Séries 1 à 3 : chevilles, genoux, hanches, puis squats lents et fentes avant.",
+            "Séries 4 à 6 : épaules, bras, poignets, puis rotations du buste.",
+            "Séries 7 et 8 : montées de genoux, talons-fesses et pas chassés sur place, de plus en plus vite."
+          ],
+          "keyPoints": "Les épaules et les poignets travaillent beaucoup au bad : ne pas les oublier. Monter en intensité petit à petit."
+        },
+        "advanced": {
+          "timer": { "effort": 60, "rest": 15, "sets": 8 },
+          "steps": [
+            "Séries 1 à 3 : mobilité en mouvement. Fentes avec rotation du buste, squats profonds, cercles de hanches.",
+            "Séries 4 à 6 : épaules et poignets, puis gestes de frappe à vide, de plus en plus rapides.",
+            "Séries 7 et 8 : montées de genoux, pas chassés, puis 3 ou 4 départs courts et explosifs."
+          ],
+          "keyPoints": "Finir par quelques départs à vitesse de match : le corps doit être prêt pour le premier exercice."
+        }
+      }
+    },
+    {
+      "id": "warm-up-run",
+      "name": "Footing d’échauffement",
+      "goal": "Quelques minutes de footing tranquille, puis des gammes et des accélérations pour préparer les jambes à l’effort.",
+      "theme": "warm-up",
+      "places": ["gym-room", "outdoor"],
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun (un tapis de course en salle)",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 60, "rest": 0, "sets": 6 },
+          "steps": [
+            "Minutes 1 à 4 : footing très tranquille, dehors ou sur un tapis.",
+            "Minute 5 : cercles de chevilles, de hanches et d’épaules, en marchant.",
+            "Minute 6 : footing avec quelques montées de genoux et talons-fesses."
+          ],
+          "keyPoints": "Allure de conversation : on doit pouvoir parler en courant. On finit réchauffé, pas fatigué."
+        },
+        "intermediate": {
+          "timer": { "effort": 60, "rest": 0, "sets": 8 },
+          "steps": [
+            "Minutes 1 à 5 : footing tranquille, un peu plus vite à chaque minute.",
+            "Minutes 6 et 7 : gammes en courant. Montées de genoux, talons-fesses, pas chassés.",
+            "Minute 8 : 2 ou 3 accélérations progressives d’environ 10 s."
+          ],
+          "keyPoints": "Les accélérations restent progressives, jamais à fond d’un coup. Respirer calmement entre elles."
+        },
+        "advanced": {
+          "timer": { "effort": 60, "rest": 0, "sets": 10 },
+          "steps": [
+            "Minutes 1 à 5 : footing tranquille, puis une allure un peu plus soutenue.",
+            "Minutes 6 à 8 : gammes. Montées de genoux, talons-fesses, pas croisés, foulées bondissantes.",
+            "Minutes 9 et 10 : 3 ou 4 accélérations de 10 s, la dernière presque à fond."
+          ],
+          "keyPoints": "Le corps doit être prêt pour un effort intense : la dernière accélération se fait à vitesse de sprint."
+        }
+      }
+    },
+    {
       "id": "active-cool-down",
       "name": "Retour au calme actif",
       "goal": "Faire redescendre le cœur doucement après l’effort, en marchant et en respirant.",
@@ -1721,6 +2447,7 @@
       "name": "Étirements",
       "goal": "Étirer en douceur les muscles qui ont travaillé, une zone par série, pour finir la séance.",
       "theme": "cool-down",
+      "places": ["gym", "home", "gym-room", "outdoor"],
       "players": { "min": 1, "max": 4 },
       "equipment": "Un tapis (facultatif)",
       "levels": {
@@ -1750,6 +2477,44 @@
             "Chaque étirement 40 s, en relâchant un peu plus à chaque expiration ; changer de côté à mi-temps."
           ],
           "keyPoints": "Après une séance très explosive, préférer des étirements légers et garder les plus poussés pour un jour de repos."
+        }
+      }
+    },
+    {
+      "id": "easy-jog-cool-down",
+      "name": "Retour au calme en trottinant",
+      "goal": "Trottiner puis marcher pour faire redescendre le cœur doucement, après une séance de course ou de salle.",
+      "theme": "cool-down",
+      "places": ["gym-room", "outdoor"],
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 60, "rest": 0, "sets": 4 },
+          "steps": [
+            "Minutes 1 et 2 : trottiner très lentement, dehors ou sur un tapis.",
+            "Minute 3 : marcher en respirant amplement : inspirer par le nez, souffler longuement par la bouche.",
+            "Minute 4 : marcher lentement, puis s’arrêter et respirer calmement."
+          ],
+          "keyPoints": "Faire redescendre le cœur doucement : on doit pouvoir parler sans effort."
+        },
+        "intermediate": {
+          "timer": { "effort": 60, "rest": 0, "sets": 5 },
+          "steps": [
+            "Minutes 1 à 3 : trottiner très lentement, en ralentissant à chaque minute.",
+            "Minute 4 : marcher en respirant amplement : inspirer par le nez, souffler longuement par la bouche.",
+            "Minute 5 : marcher lentement, puis s’arrêter et respirer calmement."
+          ],
+          "keyPoints": "Ne pas s’arrêter net après l’effort : le cœur redescend mieux en bougeant. Boire un peu d’eau à la fin."
+        },
+        "advanced": {
+          "timer": { "effort": 60, "rest": 0, "sets": 6 },
+          "steps": [
+            "Minutes 1 à 3 : footing très léger, en ralentissant à chaque minute.",
+            "Minutes 4 et 5 : marcher en respirant amplement : inspirer par le nez, souffler longuement par la bouche.",
+            "Minute 6 : quelques étirements légers des mollets et des cuisses, debout."
+          ],
+          "keyPoints": "Plus la séance a été intense, plus le retour au calme compte. Garder les étirements poussés pour un autre jour."
         }
       }
     }
