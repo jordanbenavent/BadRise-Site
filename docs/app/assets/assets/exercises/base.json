@@ -1868,7 +1868,7 @@
         "beginner": {
           "timer": { "effort": 900, "rest": 0, "sets": 1 },
           "steps": [
-            "Courir 15 min à allure très tranquille, dehors ou sur un tapis.",
+            "Courir à allure très tranquille tout le temps prévu, dehors ou sur un tapis.",
             "Allure de conversation : on doit pouvoir parler en courant.",
             "Si c’est trop dur, alterner 2 min de course et 1 min de marche, sans s’arrêter."
           ],
@@ -1877,7 +1877,7 @@
         "intermediate": {
           "timer": { "effort": 1200, "rest": 0, "sets": 1 },
           "steps": [
-            "Courir 20 min à allure régulière, en restant capable de parler.",
+            "Courir à allure régulière tout le temps prévu, en restant capable de parler.",
             "Garder le même rythme du début à la fin.",
             "Sur les 2 dernières minutes, ralentir petit à petit."
           ],
@@ -1886,7 +1886,7 @@
         "advanced": {
           "timer": { "effort": 1800, "rest": 0, "sets": 1 },
           "steps": [
-            "Courir 30 min à allure régulière, en restant à l’aise pour respirer.",
+            "Courir à allure régulière tout le temps prévu, en restant à l’aise pour respirer.",
             "Toutes les 5 min, 20 s un peu plus vite, puis revenir à l’allure de départ.",
             "Sur les 3 dernières minutes, ralentir petit à petit."
           ],
