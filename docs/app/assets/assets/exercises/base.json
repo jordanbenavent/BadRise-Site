@@ -2521,6 +2521,168 @@
           "keyPoints": "Plus la séance a été intense, plus le retour au calme compte. Garder les étirements poussés pour un autre jour."
         }
       }
+    },
+    {
+      "id": "pre-match-warm-up",
+      "name": "Échauffement d’avant-match",
+      "goal": "15 minutes pour être prêt dès le premier point : articulations, cardio léger, frappes à vide, appuis rapides. À lancer 30 minutes avant ton premier match.",
+      "theme": "warm-up",
+      "places": ["gym", "home", "gym-room", "outdoor"],
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Ta raquette",
+      "express": false,
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 60, "rest": 0, "sets": 15 },
+          "steps": [
+            "Minutes 1 à 3 : articulations. Chevilles, genoux, hanches, puis épaules, coudes et poignets.",
+            "Minutes 4 à 7 : cardio léger. Petites foulées, montées de genoux, talons-fesses, pas chassés.",
+            "Minutes 8 à 11 : frappes à vide avec ta raquette. Dégagés, smashs, amortis, puis revers, de plus en plus vite.",
+            "Minutes 12 à 15 : appuis rapides. Fentes avant, sauts de reprise d’appui, départs aux quatre coins sur 3 ou 4 pas."
+          ],
+          "keyPoints": "Monter en intensité petit à petit : finir réchauffé et vif, jamais fatigué. Boire un peu entre deux minutes."
+        },
+        "intermediate": {
+          "timer": { "effort": 60, "rest": 0, "sets": 15 },
+          "steps": [
+            "Minutes 1 à 3 : articulations. Chevilles, genoux, hanches, puis épaules, coudes et poignets.",
+            "Minutes 4 à 7 : cardio léger. Petites foulées, montées de genoux, talons-fesses, pas chassés.",
+            "Minutes 8 à 11 : frappes à vide avec ta raquette. Dégagés, smashs, amortis, puis revers, de plus en plus vite.",
+            "Minutes 12 à 15 : appuis rapides. Fentes avant, sauts de reprise d’appui, départs aux quatre coins sur 3 ou 4 pas."
+          ],
+          "keyPoints": "Monter en intensité petit à petit : finir réchauffé et vif, jamais fatigué. Boire un peu entre deux minutes."
+        },
+        "advanced": {
+          "timer": { "effort": 60, "rest": 0, "sets": 15 },
+          "steps": [
+            "Minutes 1 à 3 : articulations. Chevilles, genoux, hanches, puis épaules, coudes et poignets.",
+            "Minutes 4 à 7 : cardio léger. Petites foulées, montées de genoux, talons-fesses, pas chassés.",
+            "Minutes 8 à 11 : frappes à vide avec ta raquette. Dégagés, smashs, amortis, puis revers, de plus en plus vite.",
+            "Minutes 12 à 15 : appuis rapides. Fentes avant, sauts de reprise d’appui, départs aux quatre coins sur 3 ou 4 pas."
+          ],
+          "keyPoints": "Monter en intensité petit à petit : finir réchauffé et vif, jamais fatigué. Boire un peu entre deux minutes."
+        }
+      }
+    },
+    {
+      "id": "between-matches-recovery",
+      "name": "Récupérer",
+      "goal": "5 minutes juste après un match : faire redescendre le cœur et relâcher les jambes avant le suivant.",
+      "theme": "cool-down",
+      "places": ["gym", "home", "gym-room", "outdoor"],
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun",
+      "express": false,
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 60, "rest": 0, "sets": 5 },
+          "steps": [
+            "Minutes 1 et 2 : marcher tranquillement, en respirant amplement : inspirer par le nez, souffler longuement.",
+            "Minutes 3 et 4 : étirements doux des mollets, des cuisses et des épaules, 20 secondes chacun.",
+            "Minute 5 : s’asseoir, boire, manger un peu si le prochain match est loin."
+          ],
+          "keyPoints": "Pas d’étirement appuyé entre deux matchs : juste relâcher. Garder un vêtement chaud sur le dos."
+        },
+        "intermediate": {
+          "timer": { "effort": 60, "rest": 0, "sets": 5 },
+          "steps": [
+            "Minutes 1 et 2 : marcher tranquillement, en respirant amplement : inspirer par le nez, souffler longuement.",
+            "Minutes 3 et 4 : étirements doux des mollets, des cuisses et des épaules, 20 secondes chacun.",
+            "Minute 5 : s’asseoir, boire, manger un peu si le prochain match est loin."
+          ],
+          "keyPoints": "Pas d’étirement appuyé entre deux matchs : juste relâcher. Garder un vêtement chaud sur le dos."
+        },
+        "advanced": {
+          "timer": { "effort": 60, "rest": 0, "sets": 5 },
+          "steps": [
+            "Minutes 1 et 2 : marcher tranquillement, en respirant amplement : inspirer par le nez, souffler longuement.",
+            "Minutes 3 et 4 : étirements doux des mollets, des cuisses et des épaules, 20 secondes chacun.",
+            "Minute 5 : s’asseoir, boire, manger un peu si le prochain match est loin."
+          ],
+          "keyPoints": "Pas d’étirement appuyé entre deux matchs : juste relâcher. Garder un vêtement chaud sur le dos."
+        }
+      }
+    },
+    {
+      "id": "back-on-court",
+      "name": "Se remettre en route",
+      "goal": "4 minutes avant de remonter sur le terrain : réveiller les appuis après une attente.",
+      "theme": "warm-up",
+      "places": ["gym", "home", "gym-room", "outdoor"],
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Ta raquette",
+      "express": false,
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 0, "sets": 8 },
+          "steps": [
+            "Séries 1 et 2 : petites foulées et montées de genoux sur place.",
+            "Séries 3 et 4 : pas chassés et pas croisés, sur 3 ou 4 mètres.",
+            "Séries 5 et 6 : frappes à vide, coup droit et revers, en bougeant les pieds.",
+            "Séries 7 et 8 : départs rapides aux quatre coins, retour au centre en marchant."
+          ],
+          "keyPoints": "Vif mais court : le but est de retrouver des jambes, pas de se fatiguer."
+        },
+        "intermediate": {
+          "timer": { "effort": 30, "rest": 0, "sets": 8 },
+          "steps": [
+            "Séries 1 et 2 : petites foulées et montées de genoux sur place.",
+            "Séries 3 et 4 : pas chassés et pas croisés, sur 3 ou 4 mètres.",
+            "Séries 5 et 6 : frappes à vide, coup droit et revers, en bougeant les pieds.",
+            "Séries 7 et 8 : départs rapides aux quatre coins, retour au centre en marchant."
+          ],
+          "keyPoints": "Vif mais court : le but est de retrouver des jambes, pas de se fatiguer."
+        },
+        "advanced": {
+          "timer": { "effort": 30, "rest": 0, "sets": 8 },
+          "steps": [
+            "Séries 1 et 2 : petites foulées et montées de genoux sur place.",
+            "Séries 3 et 4 : pas chassés et pas croisés, sur 3 ou 4 mètres.",
+            "Séries 5 et 6 : frappes à vide, coup droit et revers, en bougeant les pieds.",
+            "Séries 7 et 8 : départs rapides aux quatre coins, retour au centre en marchant."
+          ],
+          "keyPoints": "Vif mais court : le but est de retrouver des jambes, pas de se fatiguer."
+        }
+      }
+    },
+    {
+      "id": "easy-walk",
+      "name": "Marche tranquille",
+      "goal": "Bouger sans se fatiguer pendant la semaine du tournoi : une marche facile pour garder les jambes fraîches.",
+      "theme": "cool-down",
+      "places": ["gym", "home", "gym-room", "outdoor"],
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun",
+      "express": false,
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 300, "rest": 0, "sets": 3 },
+          "steps": [
+            "5 premières minutes : marcher tranquillement, les épaules relâchées.",
+            "5 minutes suivantes : un peu plus vite, en balançant les bras, sans s’essouffler.",
+            "5 dernières minutes : ralentir, respirer amplement."
+          ],
+          "keyPoints": "On doit pouvoir parler sans effort. Ni course ni renforcement cette semaine : tu gardes tes jambes pour le tournoi."
+        },
+        "intermediate": {
+          "timer": { "effort": 300, "rest": 0, "sets": 3 },
+          "steps": [
+            "5 premières minutes : marcher tranquillement, les épaules relâchées.",
+            "5 minutes suivantes : un peu plus vite, en balançant les bras, sans s’essouffler.",
+            "5 dernières minutes : ralentir, respirer amplement."
+          ],
+          "keyPoints": "On doit pouvoir parler sans effort. Ni course ni renforcement cette semaine : tu gardes tes jambes pour le tournoi."
+        },
+        "advanced": {
+          "timer": { "effort": 300, "rest": 0, "sets": 3 },
+          "steps": [
+            "5 premières minutes : marcher tranquillement, les épaules relâchées.",
+            "5 minutes suivantes : un peu plus vite, en balançant les bras, sans s’essouffler.",
+            "5 dernières minutes : ralentir, respirer amplement."
+          ],
+          "keyPoints": "On doit pouvoir parler sans effort. Ni course ni renforcement cette semaine : tu gardes tes jambes pour le tournoi."
+        }
+      }
     }
   ]
 }
