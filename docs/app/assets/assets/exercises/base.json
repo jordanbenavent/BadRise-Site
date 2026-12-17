@@ -4,24 +4,24 @@
     {
       "id": "net-rush-and-recovery",
       "name": "Rush au filet + replacement",
-      "goal": "Frapper vers le bas (rusher) les volants qui arrivent haut au filet, puis revenir au centre. Le relanceur alimente depuis l’autre côté du filet.",
+      "goal": "Frapper vers le bas (rusher) les volants qui arrivent haut au filet, puis revenir au centre. Le distributeur alimente depuis l’autre côté du filet.",
       "theme": "net",
       "players": { "min": 2, "max": 4 },
-      "groupSetup": "À 3 : deux joueurs pour un relanceur, ils alternent à chaque série. À 4 : deux ateliers, un par moitié de terrain dans la longueur.",
+      "groupSetup": "À 3 : deux joueurs pour un distributeur, ils alternent à chaque série. À 4 : deux ateliers, un par moitié de terrain dans la longueur.",
       "equipment": "1 boîte de volants",
       "roles": [
         { "id": "player", "name": "Joueur", "initial": "J" },
-        { "id": "feeder", "name": "Relanceur", "initial": "R" }
+        { "id": "distributor", "name": "Distributeur", "initial": "Di" }
       ],
       "diagram": {
         "players": [
           { "role": "player", "at": [3.9, 3.05] },
-          { "role": "feeder", "at": [8.0, 3.05] }
+          { "role": "distributor", "at": [8.0, 3.05] }
         ],
         "rally": [
-          { "hitter": 1, "from": [8.0, 3.05], "to": [6.0, 1.2], "label": "Volant haut au filet" },
+          { "hitter": 1, "from": [8.0, 3.05], "to": [6.0, 1.2], "fresh": true, "label": "Volant haut au filet" },
           { "hitter": 0, "from": [6.0, 1.2], "to": [8.6, 1.7], "type": "rush", "label": "Rush" },
-          { "hitter": 1, "from": [8.0, 3.05], "to": [6.0, 4.9], "label": "Volant haut au filet" },
+          { "hitter": 1, "from": [8.0, 3.05], "to": [6.0, 4.9], "fresh": true, "label": "Volant haut au filet" },
           { "hitter": 0, "from": [6.0, 4.9], "to": [8.6, 4.4], "type": "rush", "label": "Rush" }
         ]
       },
@@ -29,8 +29,8 @@
         "beginner": {
           "timer": { "effort": 30, "rest": 30, "sets": 6 },
           "steps": [
-            "Le joueur se place au centre de son demi-terrain ; le relanceur en face, tout près du filet, avec les volants.",
-            "Le relanceur lance à la main un volant juste au-dessus du filet, une fois à gauche, une fois à droite.",
+            "Le joueur se place au centre de son demi-terrain ; le distributeur en face, tout près du filet, avec les volants.",
+            "Le distributeur lance à la main un volant juste au-dessus du filet, une fois à gauche, une fois à droite.",
             "Le joueur avance, frappe le volant vers le bas sans toucher le filet, puis revient au centre à reculons, face au filet.",
             "Un volant toutes les 3 secondes environ. On inverse les rôles à chaque série."
           ],
@@ -39,8 +39,8 @@
         "intermediate": {
           "timer": { "effort": 30, "rest": 30, "sets": 8 },
           "steps": [
-            "Le joueur au centre de son demi-terrain ; le relanceur en face, près du filet, avec sa raquette et les volants.",
-            "Le relanceur envoie à la raquette un volant juste au-dessus du filet, à gauche ou à droite, sans prévenir.",
+            "Le joueur au centre de son demi-terrain ; le distributeur en face, près du filet, avec sa raquette et les volants.",
+            "Le distributeur envoie à la raquette un volant juste au-dessus du filet, à gauche ou à droite, sans prévenir.",
             "Le joueur rushe, puis revient au centre : le volant suivant part dès qu’il y est.",
             "Rythme soutenu : un volant toutes les 2 secondes. On inverse les rôles à chaque série."
           ],
@@ -49,8 +49,8 @@
         "advanced": {
           "timer": { "effort": 20, "rest": 20, "sets": 12 },
           "steps": [
-            "Le joueur au centre de son demi-terrain ; le relanceur en face, près du filet, avec une boîte de volants.",
-            "Le relanceur envoie les volants très vite, l’un après l’autre (multivolants), à gauche et à droite.",
+            "Le joueur au centre de son demi-terrain ; le distributeur en face, près du filet, avec une boîte de volants.",
+            "Le distributeur envoie les volants très vite, l’un après l’autre (multivolants), à gauche et à droite.",
             "Volant au-dessus du filet : le joueur le rushe. Volant plus bas : il le renvoie juste derrière le filet (contre-amorti).",
             "Retour au centre entre chaque volant. 20 s à fond, 20 s de récup ; on inverse les rôles à chaque série."
           ],
@@ -1086,21 +1086,21 @@
       "goal": "Le rôle du joueur de devant en double : couper tous les volants qui passent à plat près du filet et les renvoyer vers le bas.",
       "theme": "doubles",
       "players": { "min": 2, "max": 4 },
-      "groupSetup": "À 3 : deux relanceurs en face, qui alternent. À 4 : le quatrième joue au fond derrière le joueur avant, comme en match.",
+      "groupSetup": "À 3 : deux distributeurs en face, qui alternent. À 4 : le quatrième joue au fond derrière le joueur avant, comme en match.",
       "equipment": "1 à 2 boîtes de volants",
       "roles": [
         { "id": "player", "name": "Joueur avant", "initial": "J" },
-        { "id": "feeder", "name": "Relanceur", "initial": "R" }
+        { "id": "distributor", "name": "Distributeur", "initial": "Di" }
       ],
       "diagram": {
         "players": [
           { "role": "player", "at": [5.3, 3.05] },
-          { "role": "feeder", "at": [9.6, 3.05] }
+          { "role": "distributor", "at": [9.6, 3.05] }
         ],
         "rally": [
-          { "hitter": 1, "from": [9.6, 3.05], "to": [5.7, 2.0], "type": "drive", "label": "Volant à plat" },
+          { "hitter": 1, "from": [9.6, 3.05], "to": [5.7, 2.0], "fresh": true, "type": "drive", "label": "Volant à plat" },
           { "hitter": 0, "from": [5.7, 2.0], "to": [8.8, 1.2], "type": "rush", "label": "Interception ou kill" },
-          { "hitter": 1, "from": [9.6, 3.05], "to": [5.7, 4.2], "type": "drive", "label": "Volant à plat" },
+          { "hitter": 1, "from": [9.6, 3.05], "to": [5.7, 4.2], "fresh": true, "type": "drive", "label": "Volant à plat" },
           { "hitter": 0, "from": [5.7, 4.2], "to": [8.8, 4.9], "type": "rush", "label": "Interception ou kill" }
         ]
       },
@@ -1108,8 +1108,8 @@
         "beginner": {
           "timer": { "effort": 30, "rest": 30, "sets": 6 },
           "steps": [
-            "Le joueur avant se place au niveau de la ligne de service court, raquette haute ; le relanceur en face, à mi-court.",
-            "Le relanceur pousse vers lui des volants à plat (tendus, à hauteur de poitrine), à vitesse moyenne.",
+            "Le joueur avant se place au niveau de la ligne de service court, raquette haute ; le distributeur en face, à mi-court.",
+            "Le distributeur pousse vers lui des volants à plat (tendus, à hauteur de poitrine), à vitesse moyenne.",
             "Le joueur avant les intercepte vers le bas. On inverse les rôles à chaque série."
           ],
           "keyPoints": "Raquette haute devant le visage, prise raccourcie. Frapper tôt, sans armer."
@@ -1117,8 +1117,8 @@
         "intermediate": {
           "timer": { "effort": 30, "rest": 30, "sets": 8 },
           "steps": [
-            "Le joueur avant au niveau de la ligne de service court ; le relanceur en face, à mi-court.",
-            "Le relanceur enchaîne vite (multivolants) : volants à plat, volants courts au filet, quelques hauts.",
+            "Le joueur avant au niveau de la ligne de service court ; le distributeur en face, à mi-court.",
+            "Le distributeur enchaîne vite (multivolants) : volants à plat, volants courts au filet, quelques hauts.",
             "Le joueur avant intercepte à plat et frappe fort vers le bas (kill) tout volant au-dessus du filet.",
             "Cadence soutenue. On inverse les rôles à chaque série."
           ],
@@ -1127,7 +1127,7 @@
         "advanced": {
           "timer": { "effort": 20, "rest": 30, "sets": 12 },
           "steps": [
-            "Joueur avant à la ligne de service court, relanceur à mi-court. Cadence maximale : volants à plat à gauche, à droite, au corps.",
+            "Joueur avant à la ligne de service court, distributeur à mi-court. Cadence maximale : volants à plat à gauche, à droite, au corps.",
             "Le joueur avant choisit vite : interception, kill, ou il laisse passer un volant trop haut (pour le partenaire du fond).",
             "20 s à fond, 30 s de récup. On inverse les rôles à chaque série."
           ],
@@ -1355,33 +1355,37 @@
     {
       "id": "four-corner-multi-shuttle",
       "name": "Multivolants 4 coins",
-      "goal": "Le relanceur envoie des volants aux 4 coins, l’un après l’autre ; le joueur court les frapper. Comme le shadow, mais avec de vrais volants.",
+      "goal": "Le distributeur envoie des volants aux 4 coins, l’un après l’autre ; le joueur court les frapper. Comme le shadow, mais avec de vrais volants.",
       "theme": "footwork",
       "players": { "min": 2, "max": 4 },
-      "groupSetup": "À 3 ou 4 : les autres ramassent et alimentent le relanceur. On tourne à chaque série.",
+      "groupSetup": "À 3 ou 4 : les autres ramassent et alimentent le distributeur. On tourne à chaque série.",
       "equipment": "1 à 2 boîtes de volants",
       "roles": [
         { "id": "player", "name": "Joueur", "initial": "J" },
-        { "id": "feeder", "name": "Relanceur", "initial": "R" }
+        { "id": "distributor", "name": "Distributeur", "initial": "Di" }
       ],
       "diagram": {
         "players": [
           { "role": "player", "at": [3.9, 3.05] },
-          { "role": "feeder", "at": [7.7, 3.05] }
+          { "role": "distributor", "at": [7.7, 3.05] }
         ],
         "rally": [
-          { "hitter": 1, "from": [7.7, 3.05], "to": [5.8, 0.9], "label": "Volant distribué" },
-          { "hitter": 1, "from": [7.7, 3.05], "to": [1.1, 5.1], "label": "Volant distribué" },
-          { "hitter": 1, "from": [7.7, 3.05], "to": [5.8, 5.2], "label": "Volant distribué" },
-          { "hitter": 1, "from": [7.7, 3.05], "to": [1.1, 0.9], "label": "Volant distribué" }
+          { "hitter": 1, "from": [7.7, 3.05], "to": [5.8, 0.9], "fresh": true, "label": "Volant distribué" },
+          { "hitter": 0, "from": [5.8, 0.9], "to": [7.6, 1.1], "type": "net", "label": "Contre-amorti" },
+          { "hitter": 1, "from": [7.7, 3.05], "to": [1.1, 5.1], "fresh": true, "label": "Volant distribué" },
+          { "hitter": 0, "from": [1.1, 5.1], "to": [12.3, 4.9], "type": "clear", "label": "Dégagé" },
+          { "hitter": 1, "from": [7.7, 3.05], "to": [5.8, 5.2], "fresh": true, "label": "Volant distribué" },
+          { "hitter": 0, "from": [5.8, 5.2], "to": [7.6, 5.0], "type": "net", "label": "Contre-amorti" },
+          { "hitter": 1, "from": [7.7, 3.05], "to": [1.1, 0.9], "fresh": true, "label": "Volant distribué" },
+          { "hitter": 0, "from": [1.1, 0.9], "to": [12.3, 1.2], "type": "clear", "label": "Dégagé" }
         ]
       },
       "levels": {
         "beginner": {
           "timer": { "effort": 30, "rest": 30, "sets": 6 },
           "steps": [
-            "Le joueur au centre de son demi-terrain ; le relanceur en face, près du filet, avec la boîte de volants.",
-            "Le relanceur envoie un volant dans chaque coin, dans l’ordre ; le joueur le frappe (amorti au filet, dégagé au fond).",
+            "Le joueur au centre de son demi-terrain ; le distributeur en face, près du filet, avec la boîte de volants.",
+            "Le distributeur envoie un volant dans chaque coin, dans l’ordre ; le joueur le frappe (amorti au filet, dégagé au fond).",
             "Le volant suivant part quand le joueur est revenu au centre. On inverse les rôles à chaque série."
           ],
           "keyPoints": "Revenir au centre à chaque fois. La qualité du déplacement passe avant la vitesse."
@@ -1389,20 +1393,20 @@
         "intermediate": {
           "timer": { "effort": 30, "rest": 30, "sets": 8 },
           "steps": [
-            "Joueur au centre, relanceur en face, près du filet. Le relanceur envoie aux 4 coins, au hasard.",
+            "Joueur au centre, distributeur en face, près du filet. Le distributeur envoie aux 4 coins, au hasard.",
             "Le joueur frappe chaque volant vers une zone : amorti au filet, dégagé ou smash au fond.",
             "Cadence de match : un volant toutes les 2 à 3 secondes. On inverse les rôles à chaque série."
           ],
-          "keyPoints": "Relanceur : distribuer juste et au bon rythme, c’est lui qui fixe l’intensité. Joueur : petit saut d’élan au centre."
+          "keyPoints": "Distributeur : distribuer juste et au bon rythme, c’est lui qui fixe l’intensité. Joueur : petit saut d’élan au centre."
         },
         "advanced": {
           "timer": { "effort": 20, "rest": 30, "sets": 12 },
           "steps": [
-            "Joueur au centre, relanceur en face, près du filet. Cadence maximale : il envoie dès que le joueur repasse au centre.",
+            "Joueur au centre, distributeur en face, près du filet. Cadence maximale : il envoie dès que le joueur repasse au centre.",
             "Le joueur frappe chaque volant avec intention : rush au filet, amorti tranché ou smash sauté au fond.",
             "20 s à fond, 30 s de récup. On inverse les rôles à chaque série."
           ],
-          "keyPoints": "Petit saut d’élan à chaque distribution. Si la frappe devient approximative, le relanceur ralentit."
+          "keyPoints": "Petit saut d’élan à chaque distribution. Si la frappe devient approximative, le distributeur ralentit."
         }
       }
     },
