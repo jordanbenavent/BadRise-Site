@@ -3,234 +3,382 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BadUp · Sur iPhone, confidentialité</title>
-  <meta name="description" content="BadUp, l’app d’entraînement badminton : l’utiliser sur iPhone, politique de confidentialité, et comment supprimer son compte ou ses données.">
-  <style>
-    /* The app's colors (palette v2, design/tokens.json): navy, citron, turquoise */
-    :root {
-      --bg: #F4F9FA;
-      --card: #FFFFFF;
-      --text: #0B1626;
-      --muted: #526170;
-      --border: #DCE6EA;
-      --header: #0E223A;
-      --on-header: #FFFFFF;
-      --on-header-soft: #C7DCE8;
-      --accent: #D7F53C;
-      --highlight: #85CED1;
-      --link: #0E223A;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #08101C;
-        --card: #101B2E;
-        --text: #EAF1F5;
-        --muted: #A9B9CC;
-        --border: #1C2B44;
-        --header: #0E223A;
-        --link: #D7F53C;
+  <title>BadUp · L’app d’entraînement badminton</title>
+  <meta name="description" content="BadUp prépare et rythme tes séances d’entraînement de badminton : séance express, exercices avec schémas animés, minuteur lisible au bord du terrain, défis de la semaine. Seul ou avec tes partenaires.">
+  <meta name="theme-color" content="#0E223A">
+  <link rel="canonical" href="https://badup.jbnvt.com/">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="BadUp · Fais monter ton bad">
+  <meta property="og:description" content="L’app qui prépare et rythme tes séances d’entraînement de badminton, seul ou avec tes partenaires.">
+  <meta property="og:url" content="https://badup.jbnvt.com/">
+  <meta property="og:image" content="https://badup.jbnvt.com/assets/icon-512.png">
+  <link rel="preload" href="assets/fonts/SpaceGrotesk_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script>
+    // The privacy policy and the deletion pages moved to confidentialite/: links given
+    // before (Play Store, emails) keep working.
+    (function () {
+      var moved = { "#confidentialite": "", "#suppression": "#suppression", "#donnees": "#donnees" };
+      if (Object.prototype.hasOwnProperty.call(moved, location.hash)) {
+        location.replace("confidentialite/" + moved[location.hash]);
       }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    }
-    header { background: var(--header); color: var(--on-header); }
-    .top { max-width: 760px; margin: 0 auto; padding: 32px 16px 24px; }
-    .title { display: flex; align-items: center; gap: 14px; }
-    .logo { flex: none; }
-    .brand { font-weight: 800; font-size: 30px; letter-spacing: -0.02em; margin: 0; line-height: 1.1; }
-    .brand span { color: var(--accent); }
-    .tagline { margin: 4px 0 0; font-size: 15px; color: var(--on-header-soft); }
-    .updated { margin: 16px 0 0; font-size: 14px; color: var(--on-header-soft); }
-    nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; }
-    nav a {
-      color: var(--on-header); text-decoration: none; font-size: 14px; font-weight: 600;
-      border: 1px solid rgba(255, 255, 255, 0.28); border-radius: 999px; padding: 6px 14px;
-    }
-    nav a:hover { border-color: var(--accent); }
-    main { max-width: 760px; margin: 0 auto; padding: 8px 16px 64px; }
-    section {
-      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
-      padding: 24px; margin-top: 16px;
-    }
-    h2 { font-size: 22px; margin: 0 0 8px; letter-spacing: -0.01em; }
-    h3 { font-size: 17px; margin: 24px 0 4px; }
-    p, li { margin: 6px 0; }
-    ul, ol { padding-left: 20px; }
-    a { color: var(--link); }
-    .callout {
-      border-left: 4px solid var(--highlight); padding: 8px 14px; margin: 12px 0;
-      background: color-mix(in srgb, var(--highlight) 14%, transparent); border-radius: 0 8px 8px 0;
-    }
-    .muted { color: var(--muted); font-size: 14px; }
-    .button {
-      display: inline-block; margin: 12px 0 4px; padding: 14px 28px; border-radius: 999px;
-      background: var(--accent); color: #0B1626; font-weight: 700; text-decoration: none;
-    }
-  </style>
+    })();
+  </script>
 </head>
 <body>
-<header>
-  <div class="top">
-    <div class="title">
-      <!-- badup-handoff/design/logo.svg (the shuttle is always white) -->
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="56" height="56" class="logo" aria-hidden="true"><rect x="1" y="1" width="98" height="98" rx="20" fill="#0E223A" stroke="#2A4A70" stroke-width="1.2"/><path d="M30.3 56.8 L10 66.4 L10 70.7Z M23.2 67 L6.5 76.6 L6.5 81.2Z" fill="#7FA3C4"/><path d="M26 35 L63.6 42.2 Q43.1 66.3 9.2 89.7 L45 47.5Z" fill="#D7F53C"/><path d="M62.3 47.6 L91.9 45.4 L91.9 50 L59 51.5Z M63.3 51 H64.9 V60.2 H63.3Z M75.8 50.5 H77.5 V60.2 H75.8Z M88.3 50 H90.7 V67.2 H88.3Z M51.6 59.9 H90.7 V62 H49.6Z" fill="#FFFFFF"/><path d="M77.96 16.11 A3.75 3.75 0 1 1 81.02 22.05Z M75.49 16.76 L59.74 18.47 A3.35 3.35 0 1 0 61.39 24.89 L76.01 18.77 A1.05 1.05 0 0 0 75.49 16.76Z M76.69 19.63 L61.51 26.09 A3.05 3.05 0 1 0 64.53 31.34 L77.73 21.44 A1.05 1.05 0 0 0 76.69 19.63Z M78.02 22.5 L66.72 32.17 A3.2 3.2 0 1 0 71.48 36.34 L79.58 23.87 A1.05 1.05 0 0 0 78.02 22.5Z" fill="#FFFFFF"/></svg>
-      <div>
-        <p class="brand">Bad<span>Up</span></p>
-        <p class="tagline">Fais monter ton bad</p>
-      </div>
-    </div>
-    <p class="updated">L’app qui prépare et rythme tes séances d’entraînement de badminton · mis à jour le 16 décembre 2026</p>
-    <nav>
-      <a href="#iphone">Sur iPhone</a>
-      <a href="#confidentialite">Confidentialité</a>
-      <a href="#suppression">Supprimer mon compte</a>
-      <a href="#donnees">Supprimer mes données</a>
-      <a href="#contact">Contact</a>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="BadUp, accueil">
+      <img src="assets/logo.svg" alt="" width="36" height="36">
+      <span>Bad<b>Up</b></span>
+    </a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#fonctionnalites">Fonctionnalités</a>
+      <a class="optional" href="#iphone">Installer</a>
+      <a class="optional" href="#questions">Questions</a>
+      <a href="confidentialite/">Confidentialité</a>
     </nav>
+    <a class="btn btn-primary" href="app/">Ouvrir l’app</a>
   </div>
 </header>
-<main>
 
+<main id="main">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">L’app d’entraînement badminton</p>
+        <h1>Fais monter <em>ton bad</em>.</h1>
+        <p class="lead">BadUp prépare ta séance en quelques secondes, puis la rythme au bord du terrain : effort, récup, consignes et annonces vocales. Seul ou avec tes partenaires, du gymnase au footing.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#iphone">Commencer</a>
+          <a class="btn btn-ghost" href="#fonctionnalites">Voir ce qu’elle fait</a>
+        </div>
+        <p class="note">Sans compte, sans publicité. Tes données restent sur ton téléphone.</p>
+      </div>
+      <div class="hero-phones" aria-hidden="true">
+        <div class="phone"><img src="assets/shots/10b-live-effort.webp" alt="" width="300" height="649"></div>
+        <div class="phone"><img src="assets/shots/07-express.webp" alt="" width="300" height="649"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Figures -->
+  <div class="stats">
+    <div class="wrap">
+      <ul>
+        <li><strong>~60</strong><span>exercices prêts à jouer</span></li>
+        <li><strong>1 à 4</strong><span>joueurs par séance</span></li>
+        <li><strong>4 lieux</strong><span>gymnase, maison, muscu, dehors</span></li>
+        <li><strong>0 pub</strong><span>et aucun pistage</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- How it works -->
+  <section id="comment">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Comment ça marche</p>
+        <h2>De l’idée au dernier volant, en trois temps</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Prépare</h3>
+          <p>Choisis où, combien de temps, à combien et ce que tu veux travailler. BadUp compose la séance, ou tu la construis exercice par exercice.</p>
+        </li>
+        <li>
+          <h3>Joue</h3>
+          <p>Pose le téléphone au bord du terrain. Le minuteur s’affiche en grand, la voix annonce chaque série : tu n’as plus qu’à jouer.</p>
+        </li>
+        <li>
+          <h3>Progresse</h3>
+          <p>Ton historique, tes stats du mois, ta série de semaines et tes défis te montrent le chemin parcouru, et ce qui reste à travailler.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="fonctionnalites" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Fonctionnalités</p>
+        <h2>Tout ce qu’il faut pour s’entraîner vraiment</h2>
+        <p>Pensée par un joueur de badminton, pour les joueurs de badminton : de la préparation de la séance jusqu’au tournoi.</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <p class="kicker">Séance express</p>
+          <h2>Ta séance prête en dix secondes</h2>
+          <p>Dis à BadUp où tu t’entraînes, combien de temps et à combien : il compose une séance équilibrée, de l’échauffement au retour au calme.</p>
+          <ul class="points">
+            <li>Gymnase, maison, salle de muscu ou dehors : des exercices adaptés au lieu.</li>
+            <li>Un thème au choix : filet, fond de court, défense, simple, double, physique…</li>
+            <li>Un exercice ne te plaît pas ? Remplace-le d’un geste, ou modifie la séance avant de lancer.</li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <div class="phone"><img src="assets/shots/07-express.webp" alt="Écran Séance express : lieu, durée, joueurs, thème et séance proposée" width="300" height="649" loading="lazy"></div>
+        </div>
+      </div>
+
+      <div class="split reverse">
+        <div>
+          <p class="kicker">Mode terrain</p>
+          <h2>Lisible à deux mètres, même essoufflé</h2>
+          <p>Pendant la séance, l’écran passe en mode terrain : chiffres géants, effort en citron, récup en turquoise, et l’écran reste allumé.</p>
+          <ul class="points">
+            <li>Annonces vocales et bip à chaque changement : pas besoin de regarder.</li>
+            <li>+30 s, une série de plus, passer : tu ajustes sans tout arrêter.</li>
+            <li>Les points clés de l’exercice s’affichent pendant la récup.</li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <div class="phone"><img src="assets/shots/10b-live-effort.webp" alt="Séance en cours, phase EFFORT : chrono 0:32, série 4 sur 10" width="300" height="649" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/10c-live-rest.webp" alt="Séance en cours, phase RÉCUP : chrono 0:15 et points clés de l’exercice" width="300" height="649" loading="lazy"></div>
+        </div>
+      </div>
+
+      <div class="split">
+        <div>
+          <p class="kicker">Exercices</p>
+          <h2>Des exercices clairs, avec schéma animé</h2>
+          <p>Une bibliothèque d’exercices de terrain et de physique, chacun avec son objectif, son déroulé et ses points clés, du niveau débutant au confirmé.</p>
+          <ul class="points">
+            <li>Le schéma s’anime sur le terrain : qui frappe, où va le volant, qui se déplace.</li>
+            <li>Les rôles sont nommés par leur fonction : Attaquant, Défenseur, Relanceur…</li>
+            <li>Crée tes propres exercices et dessine leur schéma coup par coup.</li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <div class="phone"><img src="assets/shots/06-exercise.webp" alt="Fiche de l’exercice Défense à plat en continu, avec son schéma sur le terrain" width="300" height="649" loading="lazy"></div>
+        </div>
+      </div>
+
+      <div class="split reverse">
+        <div>
+          <p class="kicker">Motivation</p>
+          <h2>Une bonne raison de revenir chaque semaine</h2>
+          <p>Chaque séance te rapporte des plumes. Trois défis t’attendent chaque semaine, ta série de semaines grandit, et dix paliers sont à découvrir.</p>
+          <ul class="points">
+            <li>Des défis calés sur ton rythme et sur ce que tu as choisi de travailler.</li>
+            <li>Des trophées et tes records personnels.</li>
+            <li>Pas de classement : tu te compares à toi-même.</li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <div class="phone"><img src="assets/shots/51-challenges.webp" alt="Défis de la semaine, avec leur progression et les plumes à gagner" width="300" height="649" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/59-my-tier.webp" alt="Ton palier : la médaille Smash, palier 6 sur 10" width="300" height="649" loading="lazy"></div>
+        </div>
+      </div>
+
+      <div class="split">
+        <div>
+          <p class="kicker">Course <span class="tag">Android</span></p>
+          <h2>Le physique compte aussi</h2>
+          <p>Lance une course suivie au GPS, avec un objectif de distance ou de durée, ou suis le footing d’une séance dehors.</p>
+          <ul class="points">
+            <li>La voix annonce chaque kilomètre, la pause est automatique.</li>
+            <li>Téléphone en poche, écran éteint : la course continue.</li>
+            <li>Ton tracé reste sur ton téléphone, jamais envoyé.</li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <div class="phone"><img src="assets/shots/65-run-running.webp" alt="Course en cours : 3,67 km, allure moyenne et chrono" width="300" height="649" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- And also -->
+  <section id="aussi">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Et aussi</p>
+        <h2>Ta saison, pas seulement ta séance</h2>
+      </div>
+      <div class="grid">
+        <article class="tile">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+          <h3>Planning et rappels</h3>
+          <p>Planifie tes séances, garde tes créneaux habituels et prépare ta semaine en un geste. Un rappel avant chaque séance.</p>
+        </article>
+        <article class="tile">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17.5 14c2.2.3 3.6 1.9 4 4.5"/></svg></div>
+          <h3>Avec tes partenaires</h3>
+          <p>Ajoute-les avec un code QR, envoie-leur une séance ou un exercice, invite-les à jouer et vois qui vient.</p>
+        </article>
+        <article class="tile">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v3M8 21h8M9 17h6"/></svg></div>
+          <h3>Prépare ton tournoi</h3>
+          <p>Donne la date : BadUp découpe les semaines qui restent (construire, affûter, relâcher) et t’accompagne jusqu’au jour J.</p>
+        </article>
+        <article class="tile">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+          <h3>Historique et stats</h3>
+          <p>Chaque séance jouée est gardée : temps en effort, thèmes travaillés, lieux, mois après mois.</p>
+        </article>
+        <article class="tile">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3>« J’ai joué »</h3>
+          <p>Jeu libre au club, match, tournoi : note ce que tu as joué sans l’app, et ta série continue.</p>
+        </article>
+        <article class="tile">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></div>
+          <h3>Hors ligne, clair ou sombre</h3>
+          <p>La séance ne dépend jamais du réseau. Thème clair, sombre, ou celui de ton téléphone.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy -->
+  <section class="privacy-band" id="vie-privee">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Vie privée</p>
+        <h2>Tes données restent à toi</h2>
+        <p>BadUp marche sans compte. Le compte, facultatif, sert seulement à jouer avec tes partenaires et à sauvegarder tes données.</p>
+      </div>
+      <div class="promises">
+        <div class="promise">
+          <h3>Sur ton téléphone</h3>
+          <p>Sans compte, tes séances, ton historique et tes exercices ne sont envoyés nulle part.</p>
+        </div>
+        <div class="promise">
+          <h3>Ni pub, ni pistage</h3>
+          <p>Aucune publicité, aucune statistique d’usage, aucune revente de données. Ce site non plus ne te suit pas.</p>
+        </div>
+        <div class="promise">
+          <h3>Ton parcours reste privé</h3>
+          <p>Ta position n’est lue que pendant une course que tu lances, et ton tracé ne quitte jamais ton téléphone.</p>
+        </div>
+      </div>
+      <p class="more"><a class="btn btn-ghost" href="confidentialite/">Lire la politique de confidentialité</a></p>
+    </div>
+  </section>
+
+  <!-- Get the app -->
   <section id="iphone">
-    <h2>BadUp sur iPhone</h2>
-    <p>BadUp n’est pas encore sur l’App Store. En attendant, tu l’utilises depuis Safari, comme une app : mêmes écrans, mêmes exercices, mêmes séances.</p>
-    <a class="button" href="app/">Ouvrir BadUp</a>
-    <h3>L’installer sur l’écran d’accueil</h3>
-    <ol>
-      <li>Ouvre cette page dans <strong>Safari</strong>, puis touche « Ouvrir BadUp ».</li>
-      <li>Touche <strong>Partager</strong> (le carré avec une flèche), puis <strong>« Sur l’écran d’accueil »</strong>.</li>
-      <li>Ouvre BadUp depuis sa nouvelle icône : elle s’affiche en plein écran, comme une app.</li>
-    </ol>
-    <div class="callout">Ouvre-la toujours depuis l’icône. Tes séances, ton historique et tes exercices sont gardés par Safari, sur ton iPhone : ajoutée à l’écran d’accueil, Safari ne les efface pas.</div>
-    <h3>Ce qui change par rapport à Android</h3>
-    <ul>
-      <li>Pas de rappels de séance ni de notifications des partenaires (séance ou exercice reçu, invitation, réponse) : tu les vois en ouvrant l’app.</li>
-      <li>Il faut une connexion pour ouvrir l’app.</li>
-      <li>Pas de course ni de footing suivis au GPS (ni le défi « Cours N km ») : un footing se note avec « J’ai joué ».</li>
-      <li>L’éditeur de schéma se tourne en paysage : désactive le verrouillage de la rotation pour l’utiliser.</li>
-    </ul>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Installer</p>
+        <h2>Installe BadUp</h2>
+        <p>Sur iPhone dès maintenant, depuis Safari. Sur Android, l’app arrive sur Google Play.</p>
+      </div>
+      <div class="platforms">
+        <article class="platform">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></svg>Sur iPhone</h3>
+          <p>BadUp n’est pas encore sur l’App Store. En attendant, tu l’utilises depuis Safari, comme une app : mêmes écrans, mêmes exercices, mêmes séances.</p>
+          <a class="btn btn-dark" href="app/">Ouvrir BadUp</a>
+          <ol>
+            <li>Ouvre cette page dans <strong>Safari</strong>, puis touche « Ouvrir BadUp ».</li>
+            <li>Touche <strong>Partager</strong> (le carré avec une flèche), puis <strong>« Sur l’écran d’accueil »</strong>.</li>
+            <li>Ouvre BadUp depuis sa nouvelle icône : elle s’affiche en plein écran, comme une app.</li>
+          </ol>
+          <div class="callout">Ouvre-la toujours depuis l’icône. Tes séances, ton historique et tes exercices sont gardés par Safari, sur ton iPhone : ajoutée à l’écran d’accueil, Safari ne les efface pas.</div>
+          <h4>Ce qui change par rapport à Android</h4>
+          <ul>
+            <li>Pas de rappels de séance ni de notifications des partenaires (séance ou exercice reçu, invitation, réponse) : tu les vois en ouvrant l’app.</li>
+            <li>Il faut une connexion pour ouvrir l’app.</li>
+            <li>Pas de course ni de footing suivis au GPS (ni le défi « Cours N km ») : un footing se note avec « J’ai joué ».</li>
+          </ul>
+        </article>
+        <article class="platform">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></svg>Sur Android</h3>
+          <p>L’app Android a tout : rappels de séance, notifications de tes partenaires, course et footing suivis au GPS.</p>
+          <p>Elle arrive bientôt sur Google Play. Envie de l’essayer avant ? Écris à <a href="mailto:contact@jbnvt.com?subject=BadUp%20sur%20Android">contact@jbnvt.com</a>.</p>
+          <p>En attendant, la version web marche aussi dans Chrome.</p>
+          <a class="btn btn-dark" href="app/">Ouvrir BadUp</a>
+        </article>
+      </div>
+    </div>
   </section>
 
-  <section id="confidentialite">
-    <h2>Politique de confidentialité</h2>
-    <p>BadUp aide un joueur de badminton à préparer sa séance d’entraînement (exercices, séances, séance express), puis à la suivre au bord du terrain : minuteur, effort et récup, annonces vocales. Cette page explique quelles données l’application utilise, où elles sont gardées, et comment les effacer.</p>
-    <div class="callout">En bref : l’application marche sans compte, et tout reste sur ton téléphone. Le compte, facultatif, sert à ajouter des partenaires et à sauvegarder tes données (séances, historique, exercices) pour les retrouver sur un autre téléphone : le serveur garde ton adresse email, ton prénom, ton niveau, tes partenaires, ce que vous vous envoyez et cette sauvegarde, que tu peux arrêter. Pas de publicité, pas de statistiques d’usage, pas de revente de données. Ta position n’est lue que pendant une course que tu lances, ou le footing d’une séance si tu choisis de le suivre au GPS, et ton tracé reste sur ton téléphone.</div>
-
-    <h3>Ce qui reste sur ton téléphone</h3>
-    <p>Ces données sont enregistrées sur ton téléphone. <strong>Sans compte, elles ne sont envoyées nulle part.</strong> Avec un compte, tes séances, ton historique, tes exercices, tes favoris et ton profil ont aussi une copie sur le serveur (la sauvegarde, voir ci-dessous) ; le tracé de tes parcours et tes réglages ne quittent jamais ton téléphone.</p>
-    <ul>
-      <li>tes séances préparées, tes modèles et leurs dates ;</li>
-      <li>ton historique : séances jouées, ressenti et notes ;</li>
-      <li>tes courses et les footings de tes séances suivis au GPS (Android) : distance, temps de chaque kilomètre et tracé. Le tracé n’est jamais envoyé, même avec un compte, même à tes partenaires ;</li>
-      <li>les exercices que tu crées et tes exercices favoris ;</li>
-      <li>ton profil : prénom, niveau, ce que tu joues (simple, double, mixte) ;</li>
-      <li>ton objectif : un thème du mois, ou le tournoi que tu prépares (nom, date, tableaux, séances par semaine, jusqu’où tu es allé) et tes tournois passés ;</li>
-      <li>tes réglages : apparence, rappels de séance et de jeu libre au club, son, voix, écran allumé.</li>
-    </ul>
-    <p>Sur iPhone, la version web de BadUp garde ces mêmes données dans Safari, sur ton iPhone (le stockage du site), et ne les envoie nulle part non plus.</p>
-    <p>Les rappels de séance et « Jeu libre ce soir ? » (après un soir de jeu libre au club) sont des notifications programmées par le téléphone lui-même : aucun serveur ne les envoie. Les annonces vocales utilisent la synthèse vocale de ton téléphone.</p>
-
-    <h3>Ce que garde le serveur, si tu crées un compte</h3>
-    <ul>
-      <li><strong>Ton adresse email</strong> : elle sert à te connecter, avec un mot de passe. Pour confirmer ton adresse ou choisir un nouveau mot de passe, l’application t’envoie un code par email. Pour changer d’adresse (Profil, Réglages, Adresse e-mail), elle te demande ton mot de passe, puis envoie un code à la nouvelle adresse : elle remplace l’ancienne dès que tu tapes ce code.</li>
-      <li><strong>Ton prénom et ton niveau</strong> (débutant, intermédiaire, confirmé), pour que tes partenaires te reconnaissent.</li>
-      <li><strong>Ton code partenaire</strong>, créé au hasard, que tes partenaires scannent ou saisissent pour t’ajouter.</li>
-      <li><strong>Tes partenaires</strong> : la liste des comptes avec qui tu es partenaire, et depuis quand.</li>
-      <li><strong>Les séances que tu partages</strong> avec un partenaire : titre, nombre de joueurs, lieu (gymnase, maison, salle de muscu ou dehors) et exercices, avec une copie des exercices que tu as créés qu’elles utilisent. Effacées dès qu’il les ajoute ou les ignore, sinon au bout de 30 jours.</li>
-      <li><strong>Les séances que tu as jouées avec des partenaires</strong>, si tu les coches en fin de séance : la séance (titre, nombre de joueurs, exercices) et ce qui a été fait (date, durée, lieu, exercices faits, temps d’effort), jamais ton ressenti, ta note ni la distance parcourue. Effacées dès qu’ils les ajoutent à leur historique ou les ignorent, sinon au bout de 30 jours.</li>
-      <li><strong>Les exercices que tu partages</strong> avec un partenaire : une copie d’un exercice que tu as créé (nom, consignes, schéma), ou le nom d’un exercice de l’app que tu lui conseilles. Effacés dès qu’il les ajoute ou les ignore, sinon au bout de 30 jours.</li>
-      <li><strong>Tes exercices</strong> (« Mes exercices » : ceux que tu as créés, dupliqués ou reçus ; nom, objectif, consignes, minuteur, rôles, schéma, lieux où il se fait), envoyés à chaque changement avec l’heure du changement, pour les retrouver sur un autre téléphone ou après avoir réinstallé l’application. Un exercice que tu supprimes est effacé du serveur ; seuls son identifiant et l’heure de la suppression restent, pour le supprimer aussi de tes autres appareils. Effacés avec ton compte.</li>
-      <li><strong>La sauvegarde de tes données</strong> (« Sauvegarde automatique », en route dès que tu as un compte) : tes séances planifiées et tes modèles (titre, date, rappel, lieu, exercices, partenaires invités), tes séances jouées (date, durée, lieu, exercices faits, temps d’effort, ressenti, note, « J’ai joué », distance ; pour une course ou un footing suivi au GPS, la distance et le temps de chaque kilomètre, <strong>jamais le tracé</strong>), tes défis de la semaine, ton profil (ce que tu joues, créneaux habituels et soirs de jeu libre au club, ton objectif : thème du mois, ou le tournoi que tu prépares et tes tournois passés) et tes exercices favoris. Chacun est envoyé à chaque changement avec l’heure du changement ; d’une séance supprimée, seuls son identifiant et l’heure de la suppression restent. Elle sert à retrouver tes données sur un autre téléphone ou après avoir réinstallé l’application. Tu peux l’arrêter (Profil, Réglages, Sauvegarde) : la copie est alors effacée du serveur. Effacée avec ton compte.</li>
-      <li><strong>Tes invitations</strong> à une séance planifiée : titre, date, heure, durée, nombre de joueurs, les partenaires invités et leurs réponses. Effacées le lendemain de la séance.</li>
-      <li><strong>L’adresse de notification de ton téléphone</strong> (fournie par Firebase Cloud Messaging) et tes choix « Séances et exercices reçus » et « Invitations », pour te prévenir quand un partenaire t’envoie une séance ou un exercice, a joué une séance avec toi, t’invite ou répond à ton invitation. Effacée quand tu te déconnectes. Le texte de ces notifications (prénom du partenaire, titre et date de la séance) est gardé au plus un jour.</li>
-    </ul>
-
-    <h3>Pourquoi</h3>
-    <p>Uniquement pour faire fonctionner l’application : te connecter, sauvegarder tes données, ajouter des partenaires, leur envoyer des séances et des exercices, et les inviter. La base légale est l’exécution du service que tu demandes en créant un compte.</p>
-
-    <h3>Qui voit quoi</h3>
-    <ul>
-      <li>Ton <strong>prénom et ton niveau</strong> ne sont visibles que de toi et de tes partenaires. Personne d’autre ne peut les lire.</li>
-      <li>Ton <strong>adresse email</strong> n’est montrée à personne dans l’application.</li>
-      <li>Ton <strong>code partenaire</strong> n’est visible que de toi : tu choisis à qui le montrer ou le partager. Toute personne qui a ton code peut devenir ton partenaire ; tu peux la retirer à tout moment.</li>
-      <li>Une <strong>séance</strong> ou un <strong>exercice partagé</strong>, ou une <strong>invitation</strong>, n’est visible que de toi et des partenaires à qui tu l’envoies.</li>
-      <li>Une <strong>séance jouée</strong> n’est envoyée qu’aux partenaires que tu coches en fin de séance, sans ton ressenti ni ta note.</li>
-      <li>Tes <strong>exercices</strong> ne sont visibles que de toi (sauf ceux que tu partages).</li>
-      <li>Ta <strong>sauvegarde</strong> (séances, historique, défis, profil) n’est lisible que par toi : tes partenaires ne la voient pas. Sans compte, ou la sauvegarde arrêtée, tes séances et ton historique ne sont que sur ton téléphone.</li>
-    </ul>
-
-    <h3>Autorisations du téléphone</h3>
-    <ul>
-      <li><strong>Appareil photo</strong> : seulement pour scanner le code QR d’un partenaire, quand tu le demandes. L’image n’est ni enregistrée ni envoyée.</li>
-      <li><strong>Notifications</strong> : pour les rappels de séance que tu as choisis, « Jeu libre ce soir ? » après un soir de jeu libre au club et, avec un compte, pour les séances, exercices et invitations de tes partenaires (désactivables dans l’écran Notifications).</li>
-      <li><strong>Démarrage du téléphone</strong> : pour reprogrammer tes rappels après un redémarrage.</li>
-      <li><strong>Position (précise), seulement quand l’appli est en cours d’utilisation</strong> : pour mesurer la distance et l’allure d’une course que tu lances, ou du footing d’une séance quand tu choisis de le suivre au GPS (réglage « Footing suivi au GPS »). Pour une course, le GPS s’allume à « Partir » et s’éteint à la fin ; pour un footing, il s’allume quand le footing approche et s’éteint quand il est fini. Jamais en dehors, jamais en arrière-plan sans course ou séance en cours. La position vient des services de localisation d’Android ; BadUp ne l’envoie à aucun serveur.</li>
-      <li><strong>Service de premier plan (localisation)</strong> : pendant une course, la notification « Course en cours » permet de continuer à mesurer écran éteint, téléphone en poche. Elle disparaît à la fin de la course. Pour le footing d’une séance, la notification « Séance en cours » apparaît au début du footing et disparaît à la fin de la séance.</li>
-    </ul>
-
-    <h3>Services utilisés</h3>
-    <ul>
-      <li><strong>Supabase</strong> (serveurs en Europe) : hébergement des comptes, de la liste des partenaires et de la sauvegarde de tes données.</li>
-      <li><strong>Gmail</strong> (Google) : envoi des emails contenant un code (confirmation de l’adresse, mot de passe oublié, changement d’adresse).</li>
-      <li><strong>Firebase Cloud Messaging</strong> (Google) : acheminement des notifications de tes partenaires jusqu’à ton téléphone Android, avec un compte seulement.</li>
-      <li><strong>GitHub Pages</strong> (GitHub) : hébergement de cette page, de la version web de BadUp et du logo affiché dans ces emails. Comme tout hébergeur, GitHub reçoit l’adresse IP des visiteurs ; BadUp ne t’y suit pas (pas de cookies, pas de statistiques).</li>
-    </ul>
-    <p>Aucune de ces données n’est vendue ni utilisée à des fins publicitaires.</p>
-
-    <h3>Durée de conservation</h3>
-    <p>Les données du serveur sont conservées tant que ton compte existe. Quand tu supprimes ton compte, elles sont effacées immédiatement. Les données de ton téléphone restent jusqu’à ce que tu les effaces ou que tu désinstalles l’application.</p>
-
-    <h3>Tes droits</h3>
-    <p>Tu peux à tout moment accéder à tes données, les corriger (ton prénom, ton niveau et ton adresse email se modifient dans l’application), les effacer, ou t’opposer à leur traitement en supprimant ton compte. Pour toute demande, écris à l’adresse de <a href="#contact">contact</a>. Si tu estimes que tes droits ne sont pas respectés, tu peux saisir la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
+  <!-- FAQ -->
+  <section id="questions" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Questions</p>
+        <h2>Questions fréquentes</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Faut-il créer un compte ?</summary>
+          <p>Non. BadUp marche sans compte, et tout reste sur ton téléphone. Un compte sert à ajouter des partenaires, à leur envoyer des séances et à sauvegarder tes données pour les retrouver sur un autre téléphone.</p>
+        </details>
+        <details>
+          <summary>Je m’entraîne seul, est-ce que ça sert ?</summary>
+          <p>Oui : une séance se prépare pour 1 à 4 joueurs, et BadUp propose des exercices pour chaque cas, y compris du physique à la maison, en salle de muscu ou dehors.</p>
+        </details>
+        <details>
+          <summary>Faut-il du réseau au gymnase ?</summary>
+          <p>Non : sur Android, la séance en cours ne dépend jamais du réseau. Sur iPhone, la version web a besoin d’une connexion pour s’ouvrir.</p>
+        </details>
+        <details>
+          <summary>Pour quel niveau ?</summary>
+          <p>Du débutant au confirmé : chaque exercice a son déroulé et son minuteur par niveau, et la séance express choisit selon le tien.</p>
+        </details>
+        <details>
+          <summary>Comment supprimer mon compte ou mes données ?</summary>
+          <p>Depuis l’app (Profil, Réglages, Supprimer mon compte), ou en écrivant à contact@jbnvt.com. Tout est expliqué dans <a href="confidentialite/#suppression">Supprimer mon compte</a> et <a href="confidentialite/#donnees">Supprimer mes données</a>.</p>
+        </details>
+      </div>
+    </div>
   </section>
 
-  <section id="suppression">
-    <h2>Supprimer mon compte</h2>
-    <h3>Depuis l’application</h3>
-    <ol>
-      <li>Ouvre l’onglet <strong>Profil</strong>, puis touche <strong>Réglages</strong>.</li>
-      <li>Tout en bas de la page, touche <strong>Supprimer mon compte</strong> (en rouge). L’écran qui s’ouvre dit ce qui est effacé et ce qui reste sur ton téléphone.</li>
-      <li>Saisis ton mot de passe, puis touche <strong>Supprimer mon compte</strong>.</li>
-    </ol>
-    <h3>Sans l’application</h3>
-    <p>Écris à <a href="mailto:contact@jbnvt.com?subject=Suppression%20de%20mon%20compte%20BadUp">contact@jbnvt.com</a> depuis l’adresse email de ton compte, avec pour objet « Suppression de mon compte ». Il est supprimé sous 30 jours au plus, et tu reçois une confirmation.</p>
-    <h3>Ce qui est effacé</h3>
-    <ul>
-      <li>Ton compte : adresse email, prénom, niveau et code partenaire.</li>
-      <li>Tous tes liens de partenaires : tu disparais de la liste de tes partenaires.</li>
-      <li>Les séances et exercices partagés et les invitations que tu as envoyés ou reçus.</li>
-      <li>Tes exercices.</li>
-      <li>La sauvegarde de tes séances, de ton historique, de tes défis et de ton profil.</li>
-      <li>L’adresse de notification de ton téléphone et les notifications en attente.</li>
-    </ul>
-    <p>Rien n’est conservé sur le serveur. Tes séances, ton historique et tes exercices, gardés sur ton téléphone, y restent : pour les effacer aussi, voir ci-dessous.</p>
+  <!-- Final call to action -->
+  <section class="cta" id="contact">
+    <div class="wrap">
+      <div class="cta-box">
+        <h2>Ta prochaine séance commence ici.</h2>
+        <p>Une question, une idée d’exercice, un souci ? Écris-nous, on lit tout.</p>
+        <div class="cta-actions">
+          <a class="btn btn-dark" href="app/">Ouvrir BadUp</a>
+          <a class="btn btn-outline" href="mailto:contact@jbnvt.com">contact@jbnvt.com</a>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section id="donnees">
-    <h2>Supprimer une partie de mes données (sans supprimer mon compte)</h2>
-    <p>Dans l’application BadUp, tu peux effacer toi-même une partie de tes données et garder ton compte. Chaque suppression est immédiate et définitive.</p>
-    <ul>
-      <li><strong>Un partenaire</strong> : ouvre sa fiche, puis <strong>Retirer de mes partenaires</strong>. Le lien est effacé du serveur, pour vous deux, avec les séances, exercices et invitations que vous vous étiez envoyés.</li>
-      <li><strong>Prénom et niveau</strong> : Profil, Réglages, Modifier ton profil. Ton prénom peut être laissé vide ; le changement est envoyé au serveur.</li>
-      <li><strong>Un de tes exercices</strong> : Exercices, Mes exercices, ouvre l’exercice, <strong>Modifier</strong>, puis <strong>Supprimer l’exercice</strong>. Il est aussi effacé du serveur et de tes autres appareils.</li>
-      <li><strong>Une séance jouée</strong> : Profil, onglet Activité, touche la séance, puis <strong>Supprimer de l’historique</strong>. Avec un compte, elle est aussi effacée de ta sauvegarde.</li>
-      <li><strong>Ta sauvegarde</strong> : Profil, Réglages, Sauvegarde, éteins « Sauvegarde automatique », puis <strong>Arrêter et effacer la copie</strong>. Tes séances, ton historique, tes défis et ton profil sont effacés du serveur et restent sur ton téléphone. Tes exercices restent sur le serveur (ils servent aussi à tes partenaires) : pour les effacer, supprime-les ou supprime ton compte.</li>
-      <li><strong>Tout ce qui est sur le téléphone</strong> (séances, historique, favoris, profil, réglages) : désinstalle l’application, ou efface ses données dans les réglages du téléphone (Applications, BadUp, Stockage, Effacer les données).</li>
-    </ul>
-    <p>Se déconnecter (Profil, Réglages, <strong>Se déconnecter</strong>) efface du téléphone ton code partenaire et la liste de tes partenaires, mais garde ton compte (avec tes exercices et ta sauvegarde) sur le serveur. Tes séances, ton historique et tes exercices restent aussi sur le téléphone.</p>
-    <p>Pour toute autre demande, écris à <a href="mailto:contact@jbnvt.com?subject=Suppression%20de%20donn%C3%A9es%20BadUp">contact@jbnvt.com</a> depuis l’adresse email de ton compte, en précisant ce que tu veux effacer. C’est fait sous 30 jours au plus, et tu reçois une confirmation.</p>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Pour toute question sur l’application ou sur tes données : <a href="mailto:contact@jbnvt.com">contact@jbnvt.com</a></p>
-    <p class="muted">BadUp est une application indépendante, développée par un joueur de badminton pour les joueurs de badminton.</p>
-  </section>
 </main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="36" height="36"><span>Bad<b>Up</b></span></a>
+        <p>L’app qui prépare et rythme tes séances d’entraînement de badminton. Une application indépendante, développée par un joueur de badminton pour les joueurs de badminton.</p>
+      </div>
+      <div>
+        <h2>L’app</h2>
+        <ul>
+          <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+          <li><a href="#iphone">Sur iPhone</a></li>
+          <li><a href="app/">Ouvrir BadUp</a></li>
+          <li><a href="#questions">Questions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Tes données</h2>
+        <ul>
+          <li><a href="confidentialite/">Confidentialité</a></li>
+          <li><a href="confidentialite/#suppression">Supprimer mon compte</a></li>
+          <li><a href="confidentialite/#donnees">Supprimer mes données</a></li>
+          <li><a href="mailto:contact@jbnvt.com">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">© 2026 BadUp · Fais monter ton bad</p>
+  </div>
+</footer>
 </body>
 </html>
