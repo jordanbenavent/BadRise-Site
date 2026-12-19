@@ -17,7 +17,9 @@
   <meta property="og:image" content="https://badup.jbnvt.com/assets/icon-512.png">
   <link rel="preload" href="assets/fonts/SpaceGrotesk_700Bold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
   <script>
+    document.documentElement.classList.add("js");
     // The privacy policy and the deletion pages moved to confidentialite/: links given
     // before (Play Store, emails) keep working.
     (function () {
@@ -51,6 +53,14 @@
 
   <!-- Hero -->
   <div class="hero">
+    <!-- A white shuttle crossing the hero in a high arc, at each EFFORT / RÉCUP switch (site.js). -->
+    <div class="hero-sky" aria-hidden="true">
+      <svg class="hero-trail"><path data-trail/></svg>
+      <svg class="hero-shuttle" viewBox="-26 -13 52 26" data-shuttle-fly>
+        <!-- The shuttle of the logo (badup-handoff/design/logo.svg), cork at (0, 0), flying towards +x. -->
+        <path transform="rotate(27.255) translate(-79.49 -19.08)" d="M77.96 16.11 A3.75 3.75 0 1 1 81.02 22.05Z M75.49 16.76 L59.74 18.47 A3.35 3.35 0 1 0 61.39 24.89 L76.01 18.77 A1.05 1.05 0 0 0 75.49 16.76Z M76.69 19.63 L61.51 26.09 A3.05 3.05 0 1 0 64.53 31.34 L77.73 21.44 A1.05 1.05 0 0 0 76.69 19.63Z M78.02 22.5 L66.72 32.17 A3.2 3.2 0 1 0 71.48 36.34 L79.58 23.87 A1.05 1.05 0 0 0 78.02 22.5Z"/>
+      </svg>
+    </div>
     <div class="wrap">
       <div>
         <p class="eyebrow">L’app d’entraînement badminton</p>
@@ -63,7 +73,31 @@
         <p class="note">Sans compte, sans publicité. Tes données restent sur ton téléphone.</p>
       </div>
       <div class="hero-phones" aria-hidden="true">
-        <div class="phone"><img src="assets/shots/10b-live-effort.webp" alt="" width="300" height="649"></div>
+        <div class="phone live">
+          <!-- The live session screen (app: lib/ui/live/), rebuilt in HTML; site.js runs its chrono. -->
+          <div class="lv" data-phase="effort">
+            <span class="lv-ico lv-close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
+            <span class="lv-exo">Exo 1/3 · reste <span data-left>21</span> min</span>
+            <span class="lv-segs"><i></i><i></i><i></i></span>
+            <span class="lv-ico lv-i1"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="1.5"/><path d="M4 10h16M4 14.5h16M10 10v9"/></svg></span>
+            <span class="lv-ico lv-i2"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18V6L7.5 9.5H4zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></span>
+            <span class="lv-ico lv-i3"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/><circle cx="9" cy="8" r="2.2"/><circle cx="15" cy="16" r="2.2"/></svg></span>
+            <span class="lv-banner" data-banner>EFFORT</span>
+            <span class="lv-name">Défense à plat en continu</span>
+            <span class="lv-ico lv-info"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.8v.2"/></svg></span>
+            <span class="lv-time" data-time>0:32</span>
+            <span class="lv-bar"><i data-bar></i></span>
+            <span class="lv-set" data-set>Série 4 / 10</span>
+            <span class="lv-keys"><b>POINTS CLÉS</b><span>Défenseur : appuis fléchis, raquette devant la poitrine, défense en revers</span><span>Attaquant : viser le corps ou les couloirs, pas le centre</span></span>
+            <span class="lv-btn lv-b1">+30 s</span>
+            <span class="lv-btn lv-b2" data-mid>Fin série</span>
+            <span class="lv-btn lv-b3">+1 série</span>
+            <span class="lv-next"><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg>Ensuite : <b>Rush au filet + replacement · 8 min</b></span>
+            <span class="lv-round lv-prev"><svg viewBox="0 0 24 24"><path d="M7 5v14" /><path d="M19 5L9 12l10 7z" class="fill"/></svg></span>
+            <span class="lv-round lv-play"><svg viewBox="0 0 24 24"><path d="M8 5h3v14H8zM13 5h3v14h-3z" class="fill"/></svg></span>
+            <span class="lv-round lv-skip"><svg viewBox="0 0 24 24"><path d="M17 5v14"/><path d="M5 5l10 7-10 7z" class="fill"/></svg></span>
+          </div>
+        </div>
         <div class="phone"><img src="assets/shots/07-express.webp" alt="" width="300" height="649"></div>
       </div>
     </div>
@@ -84,11 +118,11 @@
   <!-- How it works -->
   <section id="comment">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="kicker">Comment ça marche</p>
         <h2>De l’idée au dernier volant, en trois temps</h2>
       </div>
-      <ol class="steps">
+      <ol class="steps reveal-children">
         <li>
           <h3>Prépare</h3>
           <p>Choisis où, combien de temps, à combien et ce que tu veux travailler. BadUp compose la séance, ou tu la construis exercice par exercice.</p>
@@ -108,13 +142,13 @@
   <!-- Features -->
   <section id="fonctionnalites" class="alt">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="kicker">Fonctionnalités</p>
         <h2>Tout ce qu’il faut pour s’entraîner vraiment</h2>
         <p>Pensée par un joueur de badminton, pour les joueurs de badminton : de la préparation de la séance jusqu’au tournoi.</p>
       </div>
 
-      <div class="split">
+      <div class="split reveal">
         <div>
           <p class="kicker">Séance express</p>
           <h2>Ta séance prête en dix secondes</h2>
@@ -130,7 +164,7 @@
         </div>
       </div>
 
-      <div class="split reverse">
+      <div class="split reverse reveal">
         <div>
           <p class="kicker">Mode terrain</p>
           <h2>Lisible à deux mètres, même essoufflé</h2>
@@ -147,7 +181,7 @@
         </div>
       </div>
 
-      <div class="split">
+      <div class="split reveal">
         <div>
           <p class="kicker">Exercices</p>
           <h2>Des exercices clairs, avec schéma animé</h2>
@@ -159,11 +193,35 @@
           </ul>
         </div>
         <div class="split-media">
-          <div class="phone"><img src="assets/shots/06-exercise.webp" alt="Fiche de l’exercice Défense à plat en continu, avec son schéma sur le terrain" width="300" height="649" loading="lazy"></div>
+          <figure class="court-card" aria-label="Schéma animé de l’exercice Dégagé, amorti, smash : le Relanceur envoie un volant long, le Joueur le renvoie en dégagé, amorti ou smash, puis le Relanceur lifte.">
+            <figcaption>
+              <span class="court-theme">Fond de court</span>
+              <strong>Dégagé, amorti, smash</strong>
+              <span class="court-meta">2 joueurs · Joueur et Relanceur</span>
+            </figcaption>
+            <!-- Exercise clear-drop-smash of the app's library (assets/exercises/base.json), in metres. -->
+            <svg class="court" viewBox="-0.7 -0.7 14.8 7.5" data-court>
+              <g class="lines">
+                <rect x="0" y="0" width="13.4" height="6.1"/>
+                <path d="M0 0.46H13.4M0 5.64H13.4M0.76 0V6.1M12.64 0V6.1M4.72 0V6.1M8.68 0V6.1M0 3.05H4.72M8.68 3.05H13.4"/>
+              </g>
+              <path class="net" d="M6.7 -0.45V6.55"/>
+              <g data-trails></g>
+              <g class="player feeder" data-player="1"><circle r="0.536"/><text dy="0.2">R</text></g>
+              <g class="player main" data-player="0"><circle r="0.536"/><text dy="0.2">J</text></g>
+              <ellipse class="shuttle-shadow" rx="0.201" ry="0.112" data-shadow/>
+              <!-- The app's shuttle (lib/ui/widgets/court_diagram.dart, _paintShuttle): cork first, in metres. -->
+              <g class="shuttle" data-shuttle><path d="M-0.0447 -0.0983L-0.4467 -0.2055L-0.4467 0.2055L-0.0447 0.0983Z"/><circle r="0.134"/></g>
+            </svg>
+            <ul class="legend">
+              <li><i class="dash white"></i>Volant long, lift (relanceur)</li>
+              <li><i class="dash citron"></i>Dégagé, amorti ou smash (joueur)</li>
+            </ul>
+          </figure>
         </div>
       </div>
 
-      <div class="split reverse">
+      <div class="split reverse reveal">
         <div>
           <p class="kicker">Motivation</p>
           <h2>Une bonne raison de revenir chaque semaine</h2>
@@ -180,7 +238,7 @@
         </div>
       </div>
 
-      <div class="split">
+      <div class="split reveal">
         <div>
           <p class="kicker">Course <span class="tag">Android</span></p>
           <h2>Le physique compte aussi</h2>
@@ -201,37 +259,37 @@
   <!-- And also -->
   <section id="aussi">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="kicker">Et aussi</p>
         <h2>Ta saison, pas seulement ta séance</h2>
       </div>
       <div class="grid">
-        <article class="tile">
+        <article class="tile reveal" style="--i:0">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
           <h3>Planning et rappels</h3>
           <p>Planifie tes séances, garde tes créneaux habituels et prépare ta semaine en un geste. Un rappel avant chaque séance.</p>
         </article>
-        <article class="tile">
+        <article class="tile reveal" style="--i:1">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17.5 14c2.2.3 3.6 1.9 4 4.5"/></svg></div>
           <h3>Avec tes partenaires</h3>
           <p>Ajoute-les avec un code QR, envoie-leur une séance ou un exercice, invite-les à jouer et vois qui vient.</p>
         </article>
-        <article class="tile">
+        <article class="tile reveal" style="--i:2">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v3M8 21h8M9 17h6"/></svg></div>
           <h3>Prépare ton tournoi</h3>
           <p>Donne la date : BadUp découpe les semaines qui restent (construire, affûter, relâcher) et t’accompagne jusqu’au jour J.</p>
         </article>
-        <article class="tile">
+        <article class="tile reveal" style="--i:0">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
           <h3>Historique et stats</h3>
           <p>Chaque séance jouée est gardée : temps en effort, thèmes travaillés, lieux, mois après mois.</p>
         </article>
-        <article class="tile">
+        <article class="tile reveal" style="--i:1">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
           <h3>« J’ai joué »</h3>
           <p>Jeu libre au club, match, tournoi : note ce que tu as joué sans l’app, et ta série continue.</p>
         </article>
-        <article class="tile">
+        <article class="tile reveal" style="--i:2">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></div>
           <h3>Hors ligne, clair ou sombre</h3>
           <p>La séance ne dépend jamais du réseau. Thème clair, sombre, ou celui de ton téléphone.</p>
@@ -243,21 +301,21 @@
   <!-- Privacy -->
   <section class="privacy-band" id="vie-privee">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="kicker">Vie privée</p>
         <h2>Tes données restent à toi</h2>
         <p>BadUp marche sans compte. Le compte, facultatif, sert seulement à jouer avec tes partenaires et à sauvegarder tes données.</p>
       </div>
       <div class="promises">
-        <div class="promise">
+        <div class="promise reveal" style="--i:0">
           <h3>Sur ton téléphone</h3>
           <p>Sans compte, tes séances, ton historique et tes exercices ne sont envoyés nulle part.</p>
         </div>
-        <div class="promise">
+        <div class="promise reveal" style="--i:1">
           <h3>Ni pub, ni pistage</h3>
           <p>Aucune publicité, aucune statistique d’usage, aucune revente de données. Ce site non plus ne te suit pas.</p>
         </div>
-        <div class="promise">
+        <div class="promise reveal" style="--i:2">
           <h3>Ton parcours reste privé</h3>
           <p>Ta position n’est lue que pendant une course que tu lances, et ton tracé ne quitte jamais ton téléphone.</p>
         </div>
@@ -269,13 +327,13 @@
   <!-- Get the app -->
   <section id="iphone">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="kicker">Installer</p>
         <h2>Installe BadUp</h2>
         <p>Sur iPhone dès maintenant, depuis Safari. Sur Android, l’app arrive sur Google Play.</p>
       </div>
       <div class="platforms">
-        <article class="platform">
+        <article class="platform reveal" style="--i:0">
           <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></svg>Sur iPhone</h3>
           <p>BadUp n’est pas encore sur l’App Store. En attendant, tu l’utilises depuis Safari, comme une app : mêmes écrans, mêmes exercices, mêmes séances.</p>
           <a class="btn btn-dark" href="app/">Ouvrir BadUp</a>
@@ -292,7 +350,7 @@
             <li>Pas de course ni de footing suivis au GPS (ni le défi « Cours N km ») : un footing se note avec « J’ai joué ».</li>
           </ul>
         </article>
-        <article class="platform">
+        <article class="platform reveal" style="--i:1">
           <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></svg>Sur Android</h3>
           <p>L’app Android a tout : rappels de séance, notifications de tes partenaires, course et footing suivis au GPS.</p>
           <p>Elle arrive bientôt sur Google Play. Envie de l’essayer avant ? Écris à <a href="mailto:contact@jbnvt.com?subject=BadUp%20sur%20Android">contact@jbnvt.com</a>.</p>
@@ -306,28 +364,28 @@
   <!-- FAQ -->
   <section id="questions" class="alt">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="kicker">Questions</p>
         <h2>Questions fréquentes</h2>
       </div>
       <div class="faq">
-        <details>
+        <details class="reveal">
           <summary>Faut-il créer un compte ?</summary>
           <p>Non. BadUp marche sans compte, et tout reste sur ton téléphone. Un compte sert à ajouter des partenaires, à leur envoyer des séances et à sauvegarder tes données pour les retrouver sur un autre téléphone.</p>
         </details>
-        <details>
+        <details class="reveal">
           <summary>Je m’entraîne seul, est-ce que ça sert ?</summary>
           <p>Oui : une séance se prépare pour 1 à 4 joueurs, et BadUp propose des exercices pour chaque cas, y compris du physique à la maison, en salle de muscu ou dehors.</p>
         </details>
-        <details>
+        <details class="reveal">
           <summary>Faut-il du réseau au gymnase ?</summary>
           <p>Non : sur Android, la séance en cours ne dépend jamais du réseau. Sur iPhone, la version web a besoin d’une connexion pour s’ouvrir.</p>
         </details>
-        <details>
+        <details class="reveal">
           <summary>Pour quel niveau ?</summary>
           <p>Du débutant au confirmé : chaque exercice a son déroulé et son minuteur par niveau, et la séance express choisit selon le tien.</p>
         </details>
-        <details>
+        <details class="reveal">
           <summary>Comment supprimer mon compte ou mes données ?</summary>
           <p>Depuis l’app (Profil, Réglages, Supprimer mon compte), ou en écrivant à contact@jbnvt.com. Tout est expliqué dans <a href="confidentialite/#suppression">Supprimer mon compte</a> et <a href="confidentialite/#donnees">Supprimer mes données</a>.</p>
         </details>
@@ -338,7 +396,7 @@
   <!-- Final call to action -->
   <section class="cta" id="contact">
     <div class="wrap">
-      <div class="cta-box">
+      <div class="cta-box reveal">
         <h2>Ta prochaine séance commence ici.</h2>
         <p>Une question, une idée d’exercice, un souci ? Écris-nous, on lit tout.</p>
         <div class="cta-actions">
