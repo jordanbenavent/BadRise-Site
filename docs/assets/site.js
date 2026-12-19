@@ -1,4 +1,4 @@
-// BadUp site: the live session chrono of the hero, the animated court and the reveal on
+// BadRise site: the live session chrono of the hero, the animated court and the reveal on
 // scroll. Plain JavaScript, no library. With prefers-reduced-motion nothing moves: the page
 // shows the still states written in the HTML.
 (function () {
@@ -81,7 +81,7 @@
           if (state.set === 1) state.minutes = 21;
         }
         if (state.phase === "rest" && state.minutes > 1) state.minutes -= 1;
-        document.dispatchEvent(new CustomEvent("badup:phase"));
+        document.dispatchEvent(new CustomEvent("badrise:phase"));
       }
       render();
     }
@@ -147,7 +147,7 @@
     }
 
     new IntersectionObserver(function (entries) { heroSeen = entries[0].isIntersecting; }).observe(hero);
-    document.addEventListener("badup:phase", fly);
+    document.addEventListener("badrise:phase", fly);
     setTimeout(fly, 1300);
   }
 

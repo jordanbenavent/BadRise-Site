@@ -1,4 +1,4 @@
-/* BadUp site: the app's palette v2 (badup-handoff/design/tokens.json) and its heading font.
+/* BadRise site: the app's palette v2 (badrise-handoff/design/tokens.json) and its heading font.
    Citron = action, turquoise = highlight, navy = brand. Text on citron or turquoise is always dark. */
 
 @font-face {
@@ -188,6 +188,14 @@ section { padding: 96px 0; }
 .stats span { font-size: 15px; color: var(--on-navy-soft); }
 @media (max-width: 700px) { .stats ul { grid-template-columns: repeat(2, 1fr); } }
 
+/* The motto, RISE: the four letters of the name */
+.motto { background: var(--navy-2); color: var(--on-navy); padding: 28px 0; }
+.motto ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.motto strong { display: block; font-family: var(--display); font-size: 26px; line-height: 1.15; color: var(--on-navy); }
+.motto strong b { color: var(--citron); font-weight: inherit; }
+.motto span { display: block; margin-top: 4px; font-size: 15px; color: var(--on-navy-soft); }
+@media (max-width: 700px) { .motto ul { grid-template-columns: repeat(2, 1fr); } }
+
 /* Steps */
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; list-style: none; margin: 0; padding: 0; counter-reset: step; }
 .steps li {
@@ -303,6 +311,8 @@ section { padding: 96px 0; }
 .footer .cols { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 32px; }
 .footer .brand { margin-bottom: 12px; }
 .footer p { margin: 0; max-width: 28em; }
+.footer .motto-line { margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--on-navy-soft); }
+.footer .motto-line b { color: var(--citron); }
 .footer h2 { font: 800 13px/1 var(--body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-navy); margin: 6px 0 16px; }
 .footer ul { list-style: none; margin: 0; padding: 0; }
 .footer li { margin: 8px 0; }
