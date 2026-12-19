@@ -1,11 +1,11 @@
 {
-    "name": "BadUp",
-    "short_name": "BadUp",
+    "name": "BadRise",
+    "short_name": "BadRise",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0E223A",
     "theme_color": "#0E223A",
-    "description": "BadUp — Fais monter ton bad.",
+    "description": "BadRise — Fais monter ton bad.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
