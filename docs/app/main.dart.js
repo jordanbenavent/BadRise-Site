@@ -89276,7 +89276,7 @@ if(q)m.push(new A.vR("Compte",A.a([new A.pU(B.aDE,"Adresse e-mail",r.gdE(),new A
 else m.push(B.aTq)
 m.push(new A.vR("Application",A.a([new A.aif(o,s),new A.pU(B.aDD,"Notifications","Rappels, invitations, s\xe9ances re\xe7ues",new A.b_A(a),s,s),new A.pU(B.aDB,"S\xe9ance en cours","\xc9cran allum\xe9, voix, bip",new A.b_B(a),s,s)],n),s))
 r=$.b
-m.push(new A.vR("Infos",A.a([new A.pU(B.aDC,"Confidentialit\xe9 et donn\xe9es",s,new A.b_C(),new A.ag(B.aje,18,r.Q,s),s),new A.pU(B.aDG,"Version",s,s,A.e("0.2.0",s,s,s,A.f(s,s,r.d,s,s,s,s,s,"Inter",s,s,15,s,s,B.h,s,1.4,!0,s,s,s,s,s,s,s,s).bP($.b.f,14),s,s,s),s)],n),s))
+m.push(new A.vR("Infos",A.a([new A.pU(B.aDC,"Confidentialit\xe9 et donn\xe9es",s,new A.b_C(),new A.ag(B.aje,18,r.Q,s),s),new A.pU(B.aDG,"Version",s,s,A.e("0.3.0",s,s,s,A.f(s,s,r.d,s,s,s,s,s,"Inter",s,s,15,s,s,B.h,s,1.4,!0,s,s,s,s,s,s,s,s).bP($.b.f,14),s,s,s),s)],n),s))
 if(q)B.b.t(m,A.a([B.lN,A.ch(!1,B.aiS,!1,!1,new A.b_D(this.a,a),!0,"Se d\xe9connecter"),B.J,new A.lY("Supprimer mon compte",new A.b_E(a),$.b.dx,!0,s)],n))
 return new A.mW("R\xe9glages",m,s,s)},
 $S:139}
