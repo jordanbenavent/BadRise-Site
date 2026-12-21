@@ -889,8 +889,8 @@
         "beginner": {
           "timer": { "effort": 180, "rest": 60, "sets": 4 },
           "steps": [
-            "Un simple sur tout le terrain, sans les couloirs. Le score part de 15-15.",
-            "Règles normales : le gagnant du point sert. La série s’arrête à 21 ou au bout du temps.",
+            "Un simple sur tout le terrain, sans les couloirs. Le score part de 9-9.",
+            "Règles normales : le gagnant du point sert. La série s’arrête à 15 ou au bout du temps.",
             "Entre deux séries, chacun dit une chose qui a marché."
           ],
           "keyPoints": "Dans le doute, jouer haut et au fond : faire jouer l’autre plutôt que forcer le coup."
@@ -898,17 +898,17 @@
         "intermediate": {
           "timer": { "effort": 180, "rest": 60, "sets": 4 },
           "steps": [
-            "Simple sur tout le terrain, score de départ 17-17.",
-            "La série s’arrête à 21 (2 points d’écart, jusqu’à 30) ou au bout du temps. Le perdant sert la suivante.",
+            "Simple sur tout le terrain, score de départ 11-11.",
+            "La série s’arrête à 15 (2 points d’écart, jusqu’à 21) ou au bout du temps. Le perdant sert la suivante.",
             "Avant chaque point, un plan simple : où servir, quel premier coup jouer."
           ],
-          "keyPoints": "Sous pression, garder son jeu : pas de coup nouveau à 19-19. Un service sûr et un premier coup prévu."
+          "keyPoints": "Sous pression, garder son jeu : pas de coup nouveau à 13-13. Un service sûr et un premier coup prévu."
         },
         "advanced": {
           "timer": { "effort": 150, "rest": 45, "sets": 5 },
           "steps": [
-            "Simple à vitesse de match, en partant mené 18-19 : on alterne qui est mené à chaque série.",
-            "La série s’arrête à 21 ou au bout du temps.",
+            "Simple à vitesse de match, en partant mené 12-13 : on alterne qui est mené à chaque série.",
+            "La série s’arrête à 15 ou au bout du temps.",
             "Le perdant de la série fait 5 fentes au filet avant la suivante."
           ],
           "keyPoints": "Sur les points importants : coups à faible risque et intention claire. Respirer et se replacer entre les points."
@@ -2681,6 +2681,1315 @@
             "5 dernières minutes : ralentir, respirer amplement."
           ],
           "keyPoints": "On doit pouvoir parler sans effort. Ni course ni renforcement cette semaine : tu gardes tes jambes pour le tournoi."
+        }
+      }
+    },
+    {
+      "id": "theme-matches",
+      "name": "Matchs à thème",
+      "goal": "Des matchs où le coup travaillé rapporte plus : on le tente en vrai, sous la pression du score, au lieu de le garder pour l’entraînement.",
+      "theme": "doubles",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 2 : en simple. À 3 : le gagnant reste, le perdant laisse sa place. À 4 : en double, on change de partenaire à chaque match.",
+      "equipment": "Quelques volants par terrain",
+      "express": false,
+      "forGroups": true,
+      "diagram": {
+        "players": [
+          {
+            "at": [2.2, 1.6]
+          },
+          {
+            "at": [2.2, 4.5]
+          },
+          {
+            "at": [9.6, 1.6]
+          },
+          {
+            "at": [9.6, 4.5]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 0,
+            "from": [2.2, 1.6],
+            "to": [10.8, 4.2],
+            "type": "clear",
+            "label": "Dégagé"
+          },
+          {
+            "hitter": 3,
+            "from": [10.8, 4.2],
+            "to": [4.6, 1.2],
+            "type": "drop",
+            "label": "Amorti"
+          },
+          {
+            "hitter": 1,
+            "from": [4.6, 1.2],
+            "to": [12.6, 1.4],
+            "type": "lift",
+            "label": "Lob"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 240, "rest": 60, "sets": 3 },
+          "steps": [
+            "Matchs en 11 points, ou au temps, sur tout le terrain.",
+            "Un point gagné avec le coup travaillé compte double ; l’animateur dit lequel avant de commencer.",
+            "Au bip, on note le score et on change d’adversaires."
+          ],
+          "keyPoints": "Tenter le coup travaillé même s’il rate : c’est le but. Compter les points à voix haute."
+        },
+        "intermediate": {
+          "timer": { "effort": 240, "rest": 60, "sets": 3 },
+          "steps": [
+            "Matchs en 15 points, ou au temps, sur tout le terrain.",
+            "Un point gagné avec le coup travaillé compte double ; une faute directe sur ce coup ne coûte rien.",
+            "Au bip, on note le score et on change d’adversaires."
+          ],
+          "keyPoints": "Préparer le coup travaillé : le placement d’avant compte autant que la frappe."
+        },
+        "advanced": {
+          "timer": { "effort": 300, "rest": 60, "sets": 3 },
+          "steps": [
+            "Matchs en 15 points (2 points d’écart, jusqu’à 21), ou au temps, sur tout le terrain.",
+            "Un point gagné avec le coup travaillé compte double, mais seulement s’il est joué dans les 3 premiers coups.",
+            "Au bip, on note le score ; le gagnant monte d’un terrain, le perdant descend."
+          ],
+          "keyPoints": "Chercher à créer l’occasion du coup travaillé, pas seulement à l’attendre. Garder son jeu sur les points serrés."
+        }
+      }
+    },
+    {
+      "id": "theme-matches-singles",
+      "name": "Matchs à thème en simple",
+      "goal": "Des simples où le coup travaillé rapporte plus : on le tente en vrai, sous la pression du score, en couvrant seul tout le terrain.",
+      "theme": "singles",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 2 : un simple. À 3 : le gagnant reste, le perdant laisse sa place. À 4 : deux simples en demi-terrain, dans la longueur ; on change d’adversaire.",
+      "equipment": "Quelques volants par terrain",
+      "express": false,
+      "forGroups": true,
+      "diagram": {
+        "players": [
+          {
+            "at": [2.2, 3.05]
+          },
+          {
+            "at": [11.2, 3.05]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 0,
+            "from": [2.2, 3.05],
+            "to": [12.0, 4.6],
+            "type": "clear",
+            "label": "Dégagé"
+          },
+          {
+            "hitter": 1,
+            "from": [12.0, 4.6],
+            "to": [5.4, 1.4],
+            "type": "drop",
+            "label": "Amorti"
+          },
+          {
+            "hitter": 0,
+            "from": [5.4, 1.4],
+            "to": [12.4, 1.6],
+            "type": "lift",
+            "label": "Lob"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 240, "rest": 60, "sets": 3 },
+          "steps": [
+            "Simples en 11 points, ou au temps, sur tout le terrain.",
+            "Un point gagné avec le coup travaillé compte double ; l’animateur dit lequel avant de commencer.",
+            "Au bip, on note le score et on change d’adversaire."
+          ],
+          "keyPoints": "Tenter le coup travaillé même s’il rate : c’est le but. Revenir au centre après chaque frappe."
+        },
+        "intermediate": {
+          "timer": { "effort": 240, "rest": 60, "sets": 3 },
+          "steps": [
+            "Simples en 15 points, ou au temps, sur tout le terrain.",
+            "Un point gagné avec le coup travaillé compte double ; une faute directe sur ce coup ne coûte rien.",
+            "Au bip, on note le score et on change d’adversaire."
+          ],
+          "keyPoints": "En simple, le coup travaillé se prépare : faire bouger l’adversaire d’abord, puis le jouer."
+        },
+        "advanced": {
+          "timer": { "effort": 300, "rest": 60, "sets": 3 },
+          "steps": [
+            "Simples en 15 points (2 points d’écart, jusqu’à 21), ou au temps.",
+            "Un point gagné avec le coup travaillé compte double, mais seulement s’il est joué dans les 3 premiers coups.",
+            "Au bip, on note le score ; le gagnant monte d’un terrain, le perdant descend."
+          ],
+          "keyPoints": "Chercher à créer l’occasion du coup travaillé. Tenir le centre et rester patient sur les points serrés."
+        }
+      }
+    },
+    {
+      "id": "group-rear-backhand",
+      "name": "Revers fond de court : les bases",
+      "goal": "Le revers du fond de court, pas à pas : se retourner, frapper haut devant soi, envoyer le volant loin. En trio, avec un lanceur.",
+      "theme": "rear-court",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 2 : un lance, un joue ; on ramasse ensemble à la fin de la série. À 3 : un lance, un joue, un ramasse ; au bip, on tourne. À 4 : deux joueurs en file.",
+      "equipment": "1 boîte de volants par trio",
+      "express": true,
+      "forGroups": true,
+      "roles": [
+        {
+          "id": "player",
+          "name": "Joueur",
+          "initial": "J"
+        },
+        {
+          "id": "distributor",
+          "name": "Distributeur",
+          "initial": "Di"
+        },
+        {
+          "id": "picker",
+          "name": "Ramasseur",
+          "initial": "Ra"
+        }
+      ],
+      "diagram": {
+        "players": [
+          {
+            "role": "player",
+            "at": [2.4, 3.05]
+          },
+          {
+            "role": "distributor",
+            "at": [8.6, 3.05]
+          },
+          {
+            "role": "picker",
+            "at": [11.6, 1.2]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 1,
+            "from": [8.6, 3.05],
+            "to": [1.4, 1.1],
+            "fresh": true,
+            "label": "Volant haut sur le revers"
+          },
+          {
+            "hitter": 0,
+            "from": [1.4, 1.1],
+            "to": [12.0, 1.5],
+            "type": "clear",
+            "label": "Revers dégagé"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le joueur attend dos au filet, déjà dans le coin du revers ; le lanceur, en face, lance haut à la main.",
+            "Le joueur lève le coude, frappe le volant au-dessus de lui avec le pouce derrière le manche.",
+            "Un volant toutes les 5 secondes : on cherche le bruit net, pas la longueur.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Le coude monte d’abord, la raquette suit. Frapper au-dessus de la tête, pas derrière."
+        },
+        "intermediate": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le joueur part du centre ; le lanceur envoie à la raquette un volant haut sur son revers, au fond.",
+            "Le joueur se retourne en deux pas, frappe en revers et envoie un dégagé long, en ligne.",
+            "Il revient au centre avant le volant suivant.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Se retourner tôt, épaule vers le filet. Viser le fond en ligne : c’est le revers le plus sûr."
+        },
+        "advanced": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le joueur part du centre ; le lanceur envoie haut et long sur le revers, parfois en avance, parfois tard.",
+            "Le joueur joue revers dégagé ou revers amorti ; le lanceur annonce le coup au moment de la frappe.",
+            "Replacement au centre en pas chassés, prêt pour le suivant.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Même préparation pour le dégagé et l’amorti : l’autre ne doit pas deviner. Frapper le plus haut possible."
+        }
+      }
+    },
+    {
+      "id": "group-overhead-intercept",
+      "name": "Intercepter en overhead",
+      "goal": "Ne pas laisser le volant descendre sur le revers : reculer vite et le frapper en coup droit au-dessus de la tête (tour de tête).",
+      "theme": "rear-court",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 2 : un lance, un joue ; on ramasse ensemble à la fin de la série. À 3 : un lance, un joue, un ramasse ; au bip, on tourne. À 4 : deux joueurs en file.",
+      "equipment": "1 boîte de volants par trio",
+      "express": true,
+      "forGroups": true,
+      "roles": [
+        {
+          "id": "player",
+          "name": "Joueur",
+          "initial": "J"
+        },
+        {
+          "id": "distributor",
+          "name": "Distributeur",
+          "initial": "Di"
+        },
+        {
+          "id": "picker",
+          "name": "Ramasseur",
+          "initial": "Ra"
+        }
+      ],
+      "diagram": {
+        "players": [
+          {
+            "role": "player",
+            "at": [3.0, 3.05]
+          },
+          {
+            "role": "distributor",
+            "at": [8.2, 3.05]
+          },
+          {
+            "role": "picker",
+            "at": [11.6, 5.0]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 1,
+            "from": [8.2, 3.05],
+            "to": [1.6, 1.3],
+            "fresh": true,
+            "label": "Volant tendu sur le revers"
+          },
+          {
+            "hitter": 0,
+            "from": [1.6, 1.3],
+            "to": [12.0, 4.6],
+            "type": "clear",
+            "label": "Dégagé en tour de tête"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur, à mi-court en face, lance haut et lentement vers le revers du joueur, au fond.",
+            "Le joueur recule en pas chassés, se place sous le volant et le frappe en coup droit au-dessus de la tête.",
+            "Il renvoie un dégagé haut vers le fond, puis revient au centre.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Reculer tôt pour avoir le temps. Le volant se frappe au-dessus de la tête, un peu côté revers."
+        },
+        "intermediate": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur sert tendu à la raquette vers le revers du joueur, au fond.",
+            "Le joueur intercepte en tour de tête : dégagé long ou amorti, il choisit.",
+            "Replacement au centre avant le service suivant.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Intercepter tôt, avant que le volant passe derrière. Le corps se tourne, le pied droit recule."
+        },
+        "advanced": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur alterne service tendu et service haut, toujours vers le revers du joueur.",
+            "Tendu : tour de tête, smash ou amorti. Haut : revers ou tour de tête, selon le temps qu’il a.",
+            "Replacement au centre à chaque fois, prêt à repartir.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Décider vite : si le volant est encore devant, tour de tête ; s’il est passé, revers. Pas d’hésitation."
+        }
+      }
+    },
+    {
+      "id": "group-rear-backhand-chain",
+      "name": "Enchaînement revers fond de court",
+      "goal": "Enchaîner le filet et le fond : un volant devant, un volant au fond sur le revers, en revenant au centre entre les deux.",
+      "theme": "rear-court",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 2 : un lance, un joue ; on ramasse ensemble à la fin de la série. À 3 : un lance, un joue, un ramasse ; au bip, on tourne. À 4 : deux joueurs en file.",
+      "equipment": "1 boîte de volants par trio",
+      "express": true,
+      "forGroups": true,
+      "roles": [
+        {
+          "id": "player",
+          "name": "Joueur",
+          "initial": "J"
+        },
+        {
+          "id": "distributor",
+          "name": "Distributeur",
+          "initial": "Di"
+        },
+        {
+          "id": "picker",
+          "name": "Ramasseur",
+          "initial": "Ra"
+        }
+      ],
+      "diagram": {
+        "players": [
+          {
+            "role": "player",
+            "at": [3.4, 3.05]
+          },
+          {
+            "role": "distributor",
+            "at": [7.6, 3.05]
+          },
+          {
+            "role": "picker",
+            "at": [11.6, 1.2]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 1,
+            "from": [7.6, 3.05],
+            "to": [5.6, 4.9],
+            "fresh": true,
+            "label": "Volant au filet"
+          },
+          {
+            "hitter": 0,
+            "from": [5.6, 4.9],
+            "to": [7.4, 4.6],
+            "type": "net",
+            "label": "Contre-amorti"
+          },
+          {
+            "hitter": 1,
+            "from": [7.6, 3.05],
+            "to": [1.3, 1.1],
+            "fresh": true,
+            "label": "Volant au fond"
+          },
+          {
+            "hitter": 0,
+            "from": [1.3, 1.1],
+            "to": [12.0, 1.5],
+            "type": "clear",
+            "label": "Revers dégagé"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur, au filet en face, lance à la main un volant devant le joueur, puis un au fond sur le revers.",
+            "Le joueur joue le volant de devant à la main ou en contre-amorti, recule et frappe le revers du fond.",
+            "Il repasse au centre entre les deux volants. Pause de 5 secondes entre deux enchaînements.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Le centre d’abord, le volant ensuite. Mieux vaut un revers court et propre qu’un revers raté."
+        },
+        "intermediate": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur envoie à la raquette : filet, fond revers, filet, fond revers.",
+            "Le joueur joue contre-amorti devant, revers dégagé au fond, et revient au centre à chaque fois.",
+            "Le volant suivant part quand le joueur repasse au centre.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Rester bas au filet, se retourner tôt au fond. Le replacement donne le rythme."
+        },
+        "advanced": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur varie l’ordre : filet ou fond, revers ou coup droit, sans prévenir.",
+            "Au fond, le joueur choisit revers ou tour de tête ; devant, contre-amorti ou lob.",
+            "Six volants de suite, puis 10 secondes pour souffler.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Lire le lancer avant de partir, pas après. Garder la même préparation partout."
+        }
+      }
+    },
+    {
+      "id": "group-clears-basket",
+      "name": "Dégagés au panier",
+      "goal": "Beaucoup de volants, peu d’attente : un lanceur envoie haut au fond, les joueurs passent à tour de rôle et dégagent loin.",
+      "theme": "rear-court",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 2 : un lance, un frappe. À 3 ou 4 : un lanceur, les autres en file au fond ; chacun frappe puis retourne en bout de file. On change de lanceur au bip.",
+      "equipment": "1 grande boîte de volants",
+      "express": true,
+      "forGroups": true,
+      "roles": [
+        {
+          "id": "player",
+          "name": "Joueur",
+          "initial": "J"
+        },
+        {
+          "id": "distributor",
+          "name": "Distributeur",
+          "initial": "Di"
+        }
+      ],
+      "diagram": {
+        "players": [
+          {
+            "role": "player",
+            "at": [2.0, 3.05]
+          },
+          {
+            "role": "player",
+            "at": [0.4, 1.6]
+          },
+          {
+            "role": "distributor",
+            "at": [8.4, 3.05]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 2,
+            "from": [8.4, 3.05],
+            "to": [1.6, 3.05],
+            "fresh": true,
+            "label": "Volant haut au fond"
+          },
+          {
+            "hitter": 0,
+            "from": [1.6, 3.05],
+            "to": [12.2, 3.05],
+            "type": "clear",
+            "label": "Dégagé"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 150, "rest": 30, "sets": 4 },
+          "steps": [
+            "Le lanceur, à mi-court en face, lance haut au fond ; les joueurs attendent en file, derrière la ligne.",
+            "Le premier frappe un dégagé, puis va en bout de file ; le suivant avance.",
+            "Un volant toutes les 4 secondes. Au bip, un autre joueur prend la place du lanceur."
+          ],
+          "keyPoints": "Se placer derrière le volant, bras levé. Frapper vers le haut : le volant doit aller loin."
+        },
+        "intermediate": {
+          "timer": { "effort": 150, "rest": 30, "sets": 4 },
+          "steps": [
+            "Le lanceur envoie à la raquette, haut au fond, à gauche ou à droite.",
+            "Chaque joueur dégage le long de la ligne, puis repart en bout de file en pas chassés.",
+            "Le lanceur garde un rythme régulier : pas de temps mort dans la file."
+          ],
+          "keyPoints": "Viser le dernier mètre du terrain. Le replacement fait partie du coup."
+        },
+        "advanced": {
+          "timer": { "effort": 150, "rest": 30, "sets": 4 },
+          "steps": [
+            "Le lanceur varie : dégagé haut, dégagé tendu, parfois un volant court.",
+            "Dégagé d’attaque sur les tendus, dégagé haut sur les hauts, amorti sur le volant court.",
+            "On compte les volants qui tombent dans le dernier mètre : record du groupe."
+          ],
+          "keyPoints": "Dégagé d’attaque : frapper tôt et devant, trajectoire juste au-dessus de la raquette adverse."
+        }
+      }
+    },
+    {
+      "id": "group-net-backhand",
+      "name": "Le revers au filet",
+      "goal": "Les trois coups du revers au filet : contre-amorti, lob et kill, selon la hauteur du volant. En trio, on tourne toutes les 2 min.",
+      "theme": "net",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 2 : un lance, un joue ; on ramasse ensemble à la fin de la série. À 3 : un lance, un joue, un ramasse ; au bip, on tourne. À 4 : deux joueurs en file.",
+      "equipment": "1 boîte de volants par trio",
+      "express": true,
+      "forGroups": true,
+      "roles": [
+        {
+          "id": "player",
+          "name": "Joueur",
+          "initial": "J"
+        },
+        {
+          "id": "distributor",
+          "name": "Distributeur",
+          "initial": "Di"
+        },
+        {
+          "id": "picker",
+          "name": "Ramasseur",
+          "initial": "Ra"
+        }
+      ],
+      "diagram": {
+        "players": [
+          {
+            "role": "player",
+            "at": [4.8, 3.05]
+          },
+          {
+            "role": "distributor",
+            "at": [8.0, 3.05]
+          },
+          {
+            "role": "picker",
+            "at": [10.6, 1.2]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 1,
+            "from": [8.0, 3.05],
+            "to": [6.0, 1.2],
+            "fresh": true,
+            "label": "Volant au filet, revers"
+          },
+          {
+            "hitter": 0,
+            "from": [6.0, 1.2],
+            "to": [7.4, 1.5],
+            "type": "net",
+            "label": "Contre-amorti"
+          },
+          {
+            "hitter": 1,
+            "from": [8.0, 3.05],
+            "to": [6.0, 1.4],
+            "fresh": true,
+            "label": "Volant bas"
+          },
+          {
+            "hitter": 0,
+            "from": [6.0, 1.4],
+            "to": [12.4, 1.3],
+            "type": "lift",
+            "label": "Lob"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur, en face au filet, lance à la main sur le revers du joueur.",
+            "Un seul coup par série : contre-amortis d’abord, puis lobs, puis kills sur des volants plus hauts.",
+            "Le joueur avance d’un pas, frappe, recule d’un pas.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Raquette devant, pouce sur le manche. Le pied droit devant pour aller au filet."
+        },
+        "intermediate": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur lance à la raquette sur le revers et annonce le coup : « filet », « lob » ou « kill ».",
+            "Le joueur part du milieu de son demi-terrain, joue le coup annoncé, revient.",
+            "Les annonces changent dans le désordre.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Même préparation pour les trois coups. Frapper le volant le plus haut possible."
+        },
+        "advanced": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur varie la hauteur sans rien dire : haut, kill ; à hauteur du filet, contre-amorti ; bas, lob.",
+            "Le joueur lit la hauteur et choisit. Le lanceur peut contre-amortir à son tour : l’échange continue.",
+            "Replacement au centre de la moitié avant après chaque coup.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Arriver tôt pour avoir le choix. Un lob de revers doit passer au-dessus de la raquette adverse."
+        }
+      }
+    },
+    {
+      "id": "group-net-kill-basket",
+      "name": "Kills au filet au panier",
+      "goal": "Tuer les volants qui arrivent haut au filet : raquette haute, petit geste sec vers le bas, puis retour au centre.",
+      "theme": "net",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 2 : un lance, un joue ; on ramasse ensemble à la fin de la série. À 3 : un lance, un joue, un ramasse ; au bip, on tourne. À 4 : deux joueurs en file.",
+      "equipment": "1 boîte de volants par trio",
+      "express": true,
+      "forGroups": true,
+      "roles": [
+        {
+          "id": "player",
+          "name": "Joueur",
+          "initial": "J"
+        },
+        {
+          "id": "distributor",
+          "name": "Distributeur",
+          "initial": "Di"
+        },
+        {
+          "id": "picker",
+          "name": "Ramasseur",
+          "initial": "Ra"
+        }
+      ],
+      "diagram": {
+        "players": [
+          {
+            "role": "player",
+            "at": [4.4, 3.05]
+          },
+          {
+            "role": "distributor",
+            "at": [8.2, 3.05]
+          },
+          {
+            "role": "picker",
+            "at": [10.6, 5.0]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 1,
+            "from": [8.2, 3.05],
+            "to": [6.0, 1.3],
+            "fresh": true,
+            "label": "Volant haut au filet"
+          },
+          {
+            "hitter": 0,
+            "from": [6.0, 1.3],
+            "to": [8.8, 1.8],
+            "type": "rush",
+            "label": "Kill"
+          },
+          {
+            "hitter": 1,
+            "from": [8.2, 3.05],
+            "to": [6.0, 4.8],
+            "fresh": true,
+            "label": "Volant haut au filet"
+          },
+          {
+            "hitter": 0,
+            "from": [6.0, 4.8],
+            "to": [8.8, 4.3],
+            "type": "rush",
+            "label": "Kill"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur, à mi-court en face, lance à la main un volant haut au-dessus du filet, à gauche puis à droite.",
+            "Le joueur avance, frappe vers le bas sans toucher le filet, revient au centre.",
+            "Un volant toutes les 4 secondes.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Raquette haute avant le lancer. Petit geste, pas de grand armé : sinon, on touche le filet."
+        },
+        "intermediate": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur lance plus vite, à droite ou à gauche, sans ordre fixe.",
+            "Le joueur kille en coup droit ou en revers, revient en pas chassés au centre.",
+            "Séries de 8 volants, 5 secondes de pause entre deux.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Frapper devant le corps. Le replacement doit être aussi rapide que l’avancée."
+        },
+        "advanced": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur mélange volants hauts et volants à hauteur du filet.",
+            "Haut : kill. À hauteur du filet : contre-amorti serré. Le joueur ne doit pas se tromper.",
+            "Séries de 10 volants, le plus vite possible sans faute de filet.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Lire la hauteur tôt. Sur un volant bas, freiner le geste : un kill raté donne le point."
+        }
+      }
+    },
+    {
+      "id": "group-net-duel-trio",
+      "name": "Duel au filet en trio",
+      "goal": "Deux joueurs s’échangent des contre-amortis au filet ; le troisième attend et remplace celui qui fait la faute.",
+      "theme": "net",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "Par 3 : deux au filet, le troisième remplace celui qui perd le point. À 4 : deux duels côte à côte, une moitié de terrain chacun.",
+      "equipment": "Quelques volants",
+      "express": true,
+      "forGroups": true,
+      "roles": [
+        {
+          "id": "player",
+          "name": "Joueur",
+          "initial": "J"
+        }
+      ],
+      "diagram": {
+        "players": [
+          {
+            "role": "player",
+            "at": [5.2, 1.6]
+          },
+          {
+            "role": "player",
+            "at": [8.2, 1.6]
+          },
+          {
+            "role": "player",
+            "at": [3.2, 5.0]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 0,
+            "from": [5.6, 1.4],
+            "to": [7.4, 1.6],
+            "type": "net",
+            "label": "Contre-amorti"
+          },
+          {
+            "hitter": 1,
+            "from": [7.4, 1.6],
+            "to": [5.8, 1.8],
+            "type": "net",
+            "label": "Contre-amorti"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 180, "rest": 20, "sets": 4 },
+          "steps": [
+            "Deux joueurs face à face au filet, dans la même moitié de terrain ; le troisième attend derrière.",
+            "Ils s’échangent des contre-amortis doux, en coopération : on compte les échanges.",
+            "Toutes les 10 frappes, le troisième remplace l’un des deux."
+          ],
+          "keyPoints": "Raquette devant et haute. Frapper doucement, le volant juste au-dessus du filet."
+        },
+        "intermediate": {
+          "timer": { "effort": 180, "rest": 20, "sets": 4 },
+          "steps": [
+            "Même placement ; cette fois on joue le point, uniquement en contre-amortis.",
+            "Un volant trop haut peut être killé. Celui qui perd le point laisse sa place.",
+            "On joue en 7 points ; le gagnant reste."
+          ],
+          "keyPoints": "Le volant le plus serré gagne. Aller le chercher tôt, au-dessus du filet."
+        },
+        "advanced": {
+          "timer": { "effort": 180, "rest": 20, "sets": 4 },
+          "steps": [
+            "Point au filet, tout le demi-terrain avant : contre-amorti, croisé, kill.",
+            "Un lob est permis, mais celui qui lobe doit tenir le point au fond.",
+            "Celui qui perd laisse sa place ; le gagnant reste."
+          ],
+          "keyPoints": "Croiser au bon moment, pas tout le temps. Garder la raquette haute après chaque frappe."
+        }
+      }
+    },
+    {
+      "id": "group-net-to-lob",
+      "name": "Filet puis lob",
+      "goal": "Défendre le filet : un volant tombe devant, on le relève en lob haut et long, puis on recule défendre au centre.",
+      "theme": "net",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 2 : un lance, un joue ; on ramasse ensemble à la fin de la série. À 3 : un lance, un joue, un ramasse ; au bip, on tourne. À 4 : deux joueurs en file.",
+      "equipment": "1 boîte de volants par trio",
+      "express": true,
+      "forGroups": true,
+      "roles": [
+        {
+          "id": "player",
+          "name": "Joueur",
+          "initial": "J"
+        },
+        {
+          "id": "distributor",
+          "name": "Distributeur",
+          "initial": "Di"
+        },
+        {
+          "id": "picker",
+          "name": "Ramasseur",
+          "initial": "Ra"
+        }
+      ],
+      "diagram": {
+        "players": [
+          {
+            "role": "player",
+            "at": [3.6, 3.05]
+          },
+          {
+            "role": "distributor",
+            "at": [7.8, 3.05]
+          },
+          {
+            "role": "picker",
+            "at": [11.8, 3.05]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 1,
+            "from": [7.8, 3.05],
+            "to": [5.8, 1.2],
+            "fresh": true,
+            "label": "Volant bas au filet"
+          },
+          {
+            "hitter": 0,
+            "from": [5.8, 1.2],
+            "to": [12.4, 1.4],
+            "type": "lift",
+            "label": "Lob"
+          },
+          {
+            "hitter": 1,
+            "from": [7.8, 3.05],
+            "to": [5.8, 4.9],
+            "fresh": true,
+            "label": "Volant bas au filet"
+          },
+          {
+            "hitter": 0,
+            "from": [5.8, 4.9],
+            "to": [12.4, 4.7],
+            "type": "lift",
+            "label": "Lob"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur, au filet en face, lance à la main un volant bas, juste derrière le filet.",
+            "Le joueur avance d’un grand pas, relève le volant en lob haut vers le fond, puis recule.",
+            "Un côté puis l’autre.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Le grand pas finit avec le pied droit devant. Le lob monte haut : il donne le temps de reculer."
+        },
+        "intermediate": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur lance à la raquette, bas au filet, à droite ou à gauche.",
+            "Le joueur lobe long en ligne ou croisé, puis recule au centre en position de défense.",
+            "Le volant suivant part quand il est revenu.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Un lob court se fait smasher : viser le fond. Reculer face au filet, raquette prête."
+        },
+        "advanced": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur varie : volant bas (lob), volant à hauteur du filet (contre-amorti).",
+            "Le joueur choisit au dernier moment ; sur le lob, il recule en défense ; sur le contre-amorti, il reste.",
+            "Séries de 8 volants.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Montrer le contre-amorti et jouer le lob, ou l’inverse : l’adversaire ne doit pas lire."
+        }
+      }
+    },
+    {
+      "id": "group-defense-basket",
+      "name": "Défense au panier",
+      "goal": "Défendre le smash : un lanceur attaque de mi-court, le joueur relève en lob long ou bloque court, puis se replace.",
+      "theme": "defense",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 2 : un lance, un joue ; on ramasse ensemble à la fin de la série. À 3 : un lance, un joue, un ramasse ; au bip, on tourne. À 4 : deux joueurs en file.",
+      "equipment": "1 boîte de volants par trio",
+      "express": true,
+      "forGroups": true,
+      "roles": [
+        {
+          "id": "player",
+          "name": "Joueur",
+          "initial": "J"
+        },
+        {
+          "id": "distributor",
+          "name": "Distributeur",
+          "initial": "Di"
+        },
+        {
+          "id": "picker",
+          "name": "Ramasseur",
+          "initial": "Ra"
+        }
+      ],
+      "diagram": {
+        "players": [
+          {
+            "role": "player",
+            "at": [3.0, 3.05]
+          },
+          {
+            "role": "distributor",
+            "at": [9.0, 3.05]
+          },
+          {
+            "role": "picker",
+            "at": [11.8, 1.2]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 1,
+            "from": [9.0, 3.05],
+            "to": [3.2, 1.6],
+            "fresh": true,
+            "type": "smash",
+            "label": "Attaque"
+          },
+          {
+            "hitter": 0,
+            "from": [3.2, 1.6],
+            "to": [12.3, 1.6],
+            "type": "lift",
+            "label": "Lob de défense"
+          },
+          {
+            "hitter": 1,
+            "from": [9.0, 3.05],
+            "to": [3.2, 4.5],
+            "fresh": true,
+            "type": "smash",
+            "label": "Attaque"
+          },
+          {
+            "hitter": 0,
+            "from": [3.2, 4.5],
+            "to": [7.6, 4.2],
+            "type": "net",
+            "label": "Bloc"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur, au filet en face, lance à la main vers le corps du joueur, sous les épaules.",
+            "Le joueur, en position de défense, raquette devant, bloque le volant court au filet.",
+            "Un volant toutes les 4 secondes, à droite, à gauche, au corps.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Pieds écartés, genoux fléchis, raquette devant le ventre. Le revers couvre presque tout."
+        },
+        "intermediate": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur smashe doucement à la raquette depuis la mi-court.",
+            "Le joueur défend en lob long ou en bloc court, comme il veut, puis revient au centre.",
+            "Séries de 8 volants.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Prêt avant la frappe, pas après. Le lob doit aller au fond, le bloc tomber près du filet."
+        },
+        "advanced": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur smashe vraiment, depuis le fond ou la mi-court, sur les côtés et au corps.",
+            "Le joueur varie : lob long, bloc court, drive de contre ; il annonce lequel il va jouer avant le smash.",
+            "Séries de 10 volants, le plus vite possible.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Garder la raquette devant même fatigué. Un drive de contre bien placé reprend l’attaque."
+        }
+      }
+    },
+    {
+      "id": "group-defense-one-two",
+      "name": "Un défenseur contre deux",
+      "goal": "Deux attaquants smashent et amortissent, un seul défenseur tient le plus longtemps possible. Endurance et placement en défense.",
+      "theme": "defense",
+      "players": { "min": 3, "max": 4 },
+      "groupSetup": "Par 3 : deux attaquants contre un défenseur, on change de défenseur au bip. À 4 : un quatrième lance les volants.",
+      "equipment": "1 boîte de volants",
+      "express": true,
+      "forGroups": true,
+      "roles": [
+        {
+          "id": "attacker",
+          "name": "Attaquant",
+          "initial": "A"
+        },
+        {
+          "id": "defender",
+          "name": "Défenseur",
+          "initial": "D"
+        }
+      ],
+      "diagram": {
+        "players": [
+          {
+            "role": "attacker",
+            "at": [9.4, 1.6]
+          },
+          {
+            "role": "attacker",
+            "at": [9.4, 4.5]
+          },
+          {
+            "role": "defender",
+            "at": [3.2, 3.05]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 0,
+            "from": [9.4, 1.6],
+            "to": [3.4, 4.2],
+            "type": "smash",
+            "label": "Smash"
+          },
+          {
+            "hitter": 2,
+            "from": [3.4, 4.2],
+            "to": [11.8, 4.5],
+            "type": "lift",
+            "label": "Lob de défense"
+          },
+          {
+            "hitter": 1,
+            "from": [11.8, 4.5],
+            "to": [5.4, 1.4],
+            "type": "drop",
+            "label": "Amorti"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 60, "rest": 30, "sets": 8 },
+          "steps": [
+            "Deux attaquants côte à côte à mi-court ; un défenseur au centre de l’autre côté.",
+            "Les attaquants jouent doux : demi-smashs et amortis ; le défenseur relève tout haut.",
+            "On coopère : le but est de tenir l’échange. Au bip, on change de défenseur."
+          ],
+          "keyPoints": "Le défenseur revient au centre après chaque frappe. Lever haut donne le temps."
+        },
+        "intermediate": {
+          "timer": { "effort": 60, "rest": 30, "sets": 8 },
+          "steps": [
+            "Même placement ; les attaquants smashent et amortissent pour de vrai.",
+            "Le défenseur relève long ou bloque court. Un volant qui tombe : on reprend avec un volant neuf.",
+            "Au bip, on change de défenseur."
+          ],
+          "keyPoints": "Lire l’attaquant qui frappe et se tourner vers lui. Le bloc court casse le rythme."
+        },
+        "advanced": {
+          "timer": { "effort": 60, "rest": 30, "sets": 8 },
+          "steps": [
+            "Les attaquants cherchent le point ; le défenseur peut contre-attaquer en drive.",
+            "Point pour le défenseur s’il tient 10 frappes ou s’il gagne l’échange.",
+            "Au bip, on change de défenseur ; on compte les points de chacun."
+          ],
+          "keyPoints": "Défendre bas et devant. Le contre-drive se joue tôt, à plat, entre les deux attaquants."
+        }
+      }
+    },
+    {
+      "id": "group-defense-drives",
+      "name": "Drives à plat en trio",
+      "goal": "Tenir le jeu à plat : deux joueurs s’échangent des drives à mi-court, le troisième remplace celui qui fait la faute.",
+      "theme": "defense",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "Par 3 : deux en drive, le troisième entre à la place de celui qui perd l’échange. À 4 : deux duels, une moitié de terrain chacun.",
+      "equipment": "Quelques volants",
+      "express": true,
+      "forGroups": true,
+      "roles": [
+        {
+          "id": "player",
+          "name": "Joueur",
+          "initial": "J"
+        }
+      ],
+      "diagram": {
+        "players": [
+          {
+            "role": "player",
+            "at": [4.6, 1.6]
+          },
+          {
+            "role": "player",
+            "at": [8.8, 1.6]
+          },
+          {
+            "role": "player",
+            "at": [3.0, 5.0]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 0,
+            "from": [4.6, 1.6],
+            "to": [8.6, 1.8],
+            "type": "drive",
+            "label": "Drive"
+          },
+          {
+            "hitter": 1,
+            "from": [8.6, 1.8],
+            "to": [4.8, 1.4],
+            "type": "drive",
+            "label": "Drive"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 180, "rest": 20, "sets": 4 },
+          "steps": [
+            "Deux joueurs face à face à mi-court, dans une moitié de terrain ; le troisième attend.",
+            "Drives doux, en coopération, à hauteur de poitrine : on compte les échanges.",
+            "Toutes les 10 frappes, le troisième entre à la place de l’un des deux."
+          ],
+          "keyPoints": "Raquette devant, coude devant. Petit geste : on pousse le volant plus qu’on ne le frappe."
+        },
+        "intermediate": {
+          "timer": { "effort": 180, "rest": 20, "sets": 4 },
+          "steps": [
+            "Même placement ; drives plus rapides, toujours en coopération.",
+            "Le volant doit passer à plat, juste au-dessus du filet ; celui qui le fait monter perd.",
+            "Celui qui perd l’échange laisse sa place."
+          ],
+          "keyPoints": "Revenir raquette devant après chaque drive. Coup droit et revers sans changer de prise."
+        },
+        "advanced": {
+          "timer": { "effort": 180, "rest": 20, "sets": 4 },
+          "steps": [
+            "On joue le point à plat : drive, contre-drive, et un bloc court quand l’autre est en retard.",
+            "Interdit de lever le volant ; un volant qui monte peut être smashé.",
+            "Points en 7 ; le gagnant reste."
+          ],
+          "keyPoints": "Avancer pour prendre le volant tôt. Varier les zones : au corps, sur les côtés."
+        }
+      }
+    },
+    {
+      "id": "group-defense-block",
+      "name": "Bloquer le smash au filet",
+      "goal": "Le bloc de défense : sur un smash, raquette devant, on amortit le volant pour qu’il tombe juste derrière le filet.",
+      "theme": "defense",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 2 : un lance, un joue ; on ramasse ensemble à la fin de la série. À 3 : un lance, un joue, un ramasse ; au bip, on tourne. À 4 : deux joueurs en file.",
+      "equipment": "1 boîte de volants par trio",
+      "express": true,
+      "forGroups": true,
+      "roles": [
+        {
+          "id": "player",
+          "name": "Joueur",
+          "initial": "J"
+        },
+        {
+          "id": "distributor",
+          "name": "Distributeur",
+          "initial": "Di"
+        },
+        {
+          "id": "picker",
+          "name": "Ramasseur",
+          "initial": "Ra"
+        }
+      ],
+      "diagram": {
+        "players": [
+          {
+            "role": "player",
+            "at": [3.4, 3.05]
+          },
+          {
+            "role": "distributor",
+            "at": [9.6, 3.05]
+          },
+          {
+            "role": "picker",
+            "at": [11.8, 5.0]
+          }
+        ],
+        "rally": [
+          {
+            "hitter": 1,
+            "from": [9.6, 3.05],
+            "to": [3.6, 1.8],
+            "fresh": true,
+            "type": "smash",
+            "label": "Smash"
+          },
+          {
+            "hitter": 0,
+            "from": [3.6, 1.8],
+            "to": [7.4, 1.6],
+            "type": "net",
+            "label": "Bloc court"
+          },
+          {
+            "hitter": 1,
+            "from": [9.6, 3.05],
+            "to": [3.6, 4.3],
+            "fresh": true,
+            "type": "smash",
+            "label": "Smash"
+          },
+          {
+            "hitter": 0,
+            "from": [3.6, 4.3],
+            "to": [7.4, 4.5],
+            "type": "net",
+            "label": "Bloc croisé"
+          }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur, au filet en face, lance à la main vers le joueur, vite et à plat.",
+            "Le joueur bloque : raquette devant, il laisse le volant rebondir sur le tamis, juste derrière le filet.",
+            "À droite, à gauche, au corps.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Ne pas frapper : tenir la raquette souple et laisser le volant mourir."
+        },
+        "intermediate": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur smashe doucement à la raquette depuis la mi-court.",
+            "Le joueur bloque court, en ligne, puis croisé ; il revient en position de défense.",
+            "Séries de 8 volants.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Le bloc croisé surprend, mais il doit rester bas. Garder les genoux fléchis."
+        },
+        "advanced": {
+          "timer": { "effort": 120, "rest": 15, "sets": 6 },
+          "steps": [
+            "Le lanceur smashe fort depuis le fond.",
+            "Le joueur bloque court ou contre en drive, selon le smash ; le lanceur peut monter au filet.",
+            "Si le lanceur monte, le joueur lobe par-dessus : l’échange continue.",
+            "Au bip, on tourne : le joueur ramasse, le ramasseur lance, le lanceur joue. À 2, on échange."
+          ],
+          "keyPoints": "Regarder où est l’attaquant : s’il monte, lober ; s’il reste au fond, bloquer."
         }
       }
     }
