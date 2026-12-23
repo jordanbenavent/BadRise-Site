@@ -14222,7 +14222,7 @@ case 2:s=A.a([],t.s)
 for(r=0;r<7;++r){q=B.apu[r]
 s.push('<circle cx="'+q.a+'" cy="'+q.b+'" r="'+q.c+'" fill="'+b+'"/>')}s=B.b.i2(s)
 break
-case 3:s='<path d="M36 62 L38 44 L45 50 L48 36 L55 46 L60 33 L65 46 L72 36 L75 50 L82 44 L84 62 C 76 54, 44 54, 36 62 Z" fill="'+b+'"/>'
+case 3:s='<path d="M36 62 C 35 46, 47 38, 60 38 C 73 38, 85 46, 84 62 L84 60 L80 56 L76 52 L72 56 L68 52 L64 56 L60 52 L56 56 L52 52 L48 56 L44 52 L40 56 L36 60 Z" fill="'+b+'"/><path d="M39.3 54.5 L32.3 46.0 L43.1 47.9 Z M44.2 46.7 L41.2 36.1 L50.4 42.2 Z M51.8 41.6 L53.3 30.7 L59.2 40.0 Z M60.8 40.0 L66.7 30.7 L68.2 41.6 Z M69.6 42.2 L78.8 36.1 L75.8 46.7 Z M76.9 47.9 L87.7 46.0 L80.7 54.5 Z" fill="'+b+'" stroke="'+b+'" stroke-width="1.5" stroke-linejoin="round"/>'
 break
 case 4:s='<path d="M37 62 C 38 46, 50 39, 60 39 C 72 39, 82 46, 83 62 C 76 52, 66 49, 60 49 C 52 49, 44 52, 37 62 Z" fill="'+b+'"/>'
 break
@@ -14244,16 +14244,17 @@ i=j==null
 q=A.a1j((i?B.qN:j).d)
 p=(i?B.qN:j)===B.JS?"#0E223A":"#D7F53C"
 l=l+('<path d="M36 58 C 36 42, 48 34, 60 34 C 72 34, 84 42, 84 58 Z" fill="'+q+'"/>')+('<path d="M60 58 L94 58 C 92 63, 80 64, 70 62 Z" fill="'+q+'"/>')+('<circle cx="60" cy="36" r="2.5" fill="'+p+'"/>')
-break A}break A}j=a.e
-if(j===B.JE){o=A.a1j(a.gRJ().d)
-l+='<circle cx="51" cy="66" r="6.5" fill="none" stroke="'+o+'" stroke-width="2"/><circle cx="69" cy="66" r="6.5" fill="none" stroke="'+o+'" stroke-width="2"/><path d="M57.5 66 H62.5" stroke="'+o+'" stroke-width="2"/>'}switch(a.y.a){case 1:l+='<path d="M45 59 L55 61 M75 59 L65 61" stroke="#0B1626" stroke-width="2.4" fill="none" stroke-linecap="round"/><ellipse cx="51" cy="66" rx="2.4" ry="2.8" fill="#0B1626"/><ellipse cx="69" cy="66" rx="2.4" ry="2.8" fill="#0B1626"/><path d="M54 78 H66" stroke="#0B1626" stroke-width="2.4" fill="none" stroke-linecap="round"/>'
+break A}break A}switch(a.y.a){case 1:l+='<path d="M45 59 L55 61 M75 59 L65 61" stroke="#0B1626" stroke-width="2.4" fill="none" stroke-linecap="round"/><ellipse cx="51" cy="66" rx="2.4" ry="2.8" fill="#0B1626"/><ellipse cx="69" cy="66" rx="2.4" ry="2.8" fill="#0B1626"/><path d="M54 78 H66" stroke="#0B1626" stroke-width="2.4" fill="none" stroke-linecap="round"/>'
 break
 case 3:l+='<path d="M45 60 L55 63 M75 60 L65 63" stroke="#0B1626" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M47 66 Q51 63 55 66 M65 66 Q69 63 73 66" stroke="#0B1626" stroke-width="2.4" fill="none" stroke-linecap="round"/><ellipse cx="60" cy="78" rx="6" ry="5" fill="#0B1626"/><path d="M56 80 Q60 83 64 80" fill="#E07A7A"/>'
 break
 case 2:l+='<ellipse cx="51" cy="66" rx="2.4" ry="2.8" fill="#0B1626"/><path d="M66 66 Q69 63 72 66" stroke="#0B1626" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M52 75 Q60 82 68 75" stroke="#0B1626" stroke-width="2.4" fill="none" stroke-linecap="round"/>'
 break
 case 0:l+='<ellipse cx="51" cy="66" rx="2.4" ry="2.8" fill="#0B1626"/><ellipse cx="69" cy="66" rx="2.4" ry="2.8" fill="#0B1626"/><path d="M52 75 Q60 82 68 75" stroke="#0B1626" stroke-width="2.4" fill="none" stroke-linecap="round"/>'
-break}l=(j===B.qJ?l+('<path d="M37 62 C 46 57, 74 57, 83 62 L81 70 C 73 67, 66 69, 60 71 C 54 69, 47 67, 39 70 Z" fill="'+A.a1j(a.gRJ().d)+'" stroke="#0E223A" stroke-width="1.6" stroke-linejoin="round"/><path d="M44 62 C 50 60, 56 60, 58 61" stroke="#FFFFFF" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.8"/>'):l)+'<circle cx="46" cy="73" r="3" fill="#E58A7A" opacity="0.35"/><circle cx="74" cy="73" r="3" fill="#E58A7A" opacity="0.35"/></g>'
+break}l+='<circle cx="46" cy="73" r="3" fill="#E58A7A" opacity="0.35"/><circle cx="74" cy="73" r="3" fill="#E58A7A" opacity="0.35"/>'
+j=a.e
+if(j===B.JE){o=A.a1j(a.gRJ().d)
+l+='<circle cx="51" cy="66" r="6.5" fill="none" stroke="'+o+'" stroke-width="2"/><circle cx="69" cy="66" r="6.5" fill="none" stroke="'+o+'" stroke-width="2"/><path d="M57.5 66 H62.5" stroke="'+o+'" stroke-width="2"/>'}l=(j===B.qJ?l+('<path d="M37 62 C 46 57, 74 57, 83 62 L81 70 C 73 67, 66 69, 60 71 C 54 69, 47 67, 39 70 Z" fill="'+A.a1j(a.gRJ().d)+'" stroke="#0E223A" stroke-width="1.6" stroke-linejoin="round"/><path d="M44 62 C 50 60, 56 60, 58 61" stroke="#FFFFFF" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.8"/>'):l)+"</g>"
 return u.o+(l.charCodeAt(0)==0?l:l)+"</svg>"},
 xJ(a,b){var s=b*3.141592653589793/180
 return new A.J(60+a*Math.cos(s),60+a*Math.sin(s))},
@@ -92807,7 +92808,7 @@ return}q=7-r
 if(r>=4){n=q>1?"touches":"touche"
 s.ec(A.eP(o,o,o,o,o,B.A,o,A.e("Encore "+q+" "+n+"\u2026",o,o,o,o,o,o,o),o,B.In,o,o,o,o,o,o,o,o,o,o))}},
 p(a){var s=null
-return new A.oK(B.aTz,"Version",s,this.gaUJ(),A.e("0.4.0",s,s,s,A.f(s,s,$.b.d,s,s,s,s,s,"Inter",s,s,15,s,s,B.f,s,1.4,!0,s,s,s,s,s,s,s,s).bx($.b.f,14),s,s,s),s)}}
+return new A.oK(B.aTz,"Version",s,this.gaUJ(),A.e("0.4.1",s,s,s,A.f(s,s,$.b.d,s,s,s,s,s,"Inter",s,s,15,s,s,B.f,s,1.4,!0,s,s,s,s,s,s,s,s).bx($.b.f,14),s,s,s),s)}}
 A.ark.prototype={
 p(a){var s,r,q,p,o,n,m,l,k=null,j=this.c,i=B.c.bi(j.gjD()),h=t.s,g=A.a([],h)
 for(s=j.gpR(),s=A.cg(s,s.r,A.y(s).c),r=s.$ti.c;s.q();){q=s.d
